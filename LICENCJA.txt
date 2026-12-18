@@ -1,0 +1,15 @@
+ParamStudio: licencja użytkowania
+
+Copyright © 2026 Grzegorz Rzeszut, FORNIX, www.fornix.pl. Wszelkie prawa zastrzeżone.
+
+1. Program można pobrać i używać za darmo, na dowolnej liczbie komputerów, także w firmie i w pracy
+   zarobkowej.
+2. Innym przekazuje się link do strony pobierania, a nie sam plik:
+   https://github.com/grzeszutxxx-cloud/paramstudio-program
+3. Nie wolno: przerabiać programu, dekompilować go ani wyciągać z niego kodu, sprzedawać go, dołączać do
+   innych programów ani rozpowszechniać zmienionych kopii.
+4. Program jest dostarczany „tak jak jest”, bez gwarancji. Autor nie odpowiada za szkody, także w plikach
+   KD Max. Przed wgraniem program sam robi kopię zapasową.
+5. KD Max to program innego producenta. ParamStudio nie jest z nim powiązane.
+6. Program zawiera Qt for Python (PySide6) na licencji LGPL-3.0 i Pythona na licencji PSF. Ich teksty są
+   dołączone do programu.
