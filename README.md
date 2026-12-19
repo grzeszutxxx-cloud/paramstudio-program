@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.4**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.5**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
@@ -18,7 +18,7 @@ z głębokości szafki.
 
 Szafkę można też **wczytać z Blum e-services**: eksport „*.bxf2” (paczka `.zip`) otwierasz przyciskiem
 „Otwórz z Blum…”. Płyty i okucia (np. AVENTOS) stają jak w Blum, okucia trafiają do KD Max jako modele 3D,
-a front liczy się z Twoich luzów z Ustawień.
+a front liczy się z Twoich luzów z Ustawień. Opis krok po kroku: [Szafka z Blum e-services](#szafka-z-blum-e-services).
 
 ![Główne okno ParamStudio: szafka dolna z jedną półką, zaznaczona półka](zrzuty/glowne_okno.png)
 
@@ -51,6 +51,73 @@ Od wersji 0.4.0 program sam sprawdza przy starcie, czy jest nowsza wersja (napis
 Pobrany nowy `ParamStudio.exe` trafia do folderu Pobrane obok starego
 (przeglądarka może nazwać go `ParamStudio (1).exe`). Zamknij ParamStudio i zastąp stary plik nowym. Ustawienia,
 szafki `.json` i kopie zostają, bo leżą poza programem.
+
+## Szafka z Blum e-services
+
+ParamStudio wczytuje szafkę zaprojektowaną w [Blum e-services](https://e-services.blum.com) razem z okuciami.
+Płyty i okucia stają tak jak w Blum, a **front liczy się z Twoich luzów** z Ustawień ParamStudio. Okucia trafiają
+do KD Max jako modele 3D, więc widać je w szafce.
+
+**1. Projekt w Blum e-services**
+
+- Zaprojektuj **jedną szafkę** z okuciami (np. AVENTOS, szuflady, zawiasy). Jedna paczka = jedna szafka.
+- Wymiary szafki i grubość płyt ustaw w Blum tak, jak ma być w KD Max: ParamStudio bierze je stamtąd.
+
+**2. Pobranie paczki `.bxf2`**
+
+- W Blum wybierz eksport (pobranie) projektu i z listy formatów weź **dowolny „… (*.bxf2)”**, np.
+  „PRO100 (*.bxf2)”.
+- Przyjdzie plik `.zip`, np. `1-wiszacy-gorny.zip`. **Nie rozpakowuj go**: ParamStudio czyta zip. W środku jest
+  plik `.bxf2` (płyty, okucia i ich położenie) i folder `cadData` z modelami 3D okuć.
+
+**3. Drugie pobranie: SketchUp (`.dae`), zalecane**
+
+- Pobierz ten sam projekt jeszcze raz, w formacie **„SketchUp (*.dae)”**.
+- Zapisz go **obok paczki, pod tą samą nazwą**: `1-wiszacy-gorny.zip` i `1-wiszacy-gorny.dae`. Gdy przeglądarka
+  doda „(1)” do nazwy, popraw ją.
+- Po co: w paczce `.bxf2` brakuje modeli niektórych części (np. zaślepek siłownika AVENTOS). ParamStudio bierze
+  je z pliku `.dae`. Bez niego szafka też się otworzy, tylko tych części nie będzie, a program to wypisze (⚠).
+
+**4. Otwarcie w ParamStudio**
+
+1. Kliknij małą **strzałkę obok przycisku „Otwórz”** i wybierz **„Otwórz z Blum…”**.
+2. Wskaż paczkę `.zip`.
+3. Wybierz rodzaj szafki: **stojąca**, **wisząca** albo **wysoka**. Od tego zależy górny luz frontu (do blatu albo
+   do blendy górnej).
+4. Okno z uwagami pokazuje, co program zrobił inaczej niż Blum, np. „front z Blum 672 × 359, wg Ustawień
+   672 × 360”, i czego brakuje.
+
+**5. Co dostajesz**
+
+- **Płyty** (boki, wieńce, plecy, półki) w miejscach z Blum, przyklejone do krawędzi szafki. Szafka dalej zmienia
+  się z wymiarami W, D, H w KD Max.
+- **Front** z luzów z Ustawień. Front stoi przy korpusie (w Blum bywa odsunięty o 1,5 mm). Okucia przykręcone do
+  frontu przesuwają się razem z nim. Otwieranie: AVENTOS = do góry, szuflady = szuflada.
+- **Okucia** w zakładce „Wyposażenie” pod formatkami, każde z modelem 3D (`.mrm`) i obrazkiem podglądu.
+  Modele leżą w `Dokumenty\ParamStudio\modele_blum`. Ta sama część obrócona inaczej to osobny model, bo KD Max nie
+  obraca akcesoriów.
+
+**6. Zapis do KD Max**
+
+- Sprawdź formatki na dole okna, popraw, co trzeba, i kliknij **„Zapisz do KD Max”** jak przy każdej szafce.
+- Modele okuć trafiają do kopii razem z szafką: pliki do `kitproduct\asse\BLUM`, pozycje do katalogu KD Max
+  w gałęzi **Blum e-services / Okucia / nazwa systemu** (np. „AVENTOS HK - top”). Modele, które już są w KD Max,
+  nie dopisują się drugi raz.
+- Zamknij KD Max i kliknij **„Wgraj do KD Max”**. Dopiero to zmienia pliki KD Max. Sam „Zapisz” robi tylko kopię:
+  napis „Zapisane do kopii, jeszcze NIE wgrane” i przy „Sprawdź wgranie” „Czeka na wgranie” znaczą, że trzeba
+  jeszcze kliknąć „Wgraj do KD Max”.
+
+**Dobrze wiedzieć**
+
+- Sprawdzone w KD Max na szafce wiszącej z AVENTOS HK top. Inne okucia Blum otwierają się tak samo, ale nie
+  każde było oglądane w KD Max: obejrzyj szafkę po wstawieniu.
+- Płyty o grubości, dla której Twój zestaw oklejania nie ma reguły (np. plecy 18 mm z Blum), dostają ⚠ przy
+  okleinie: ustaw ją ręcznie w tabeli formatek.
+- Gdy po „Otwórz z Blum…” pojawi się komunikat o zablokowanym zapisie, to zwykle Windows Defender
+  („Kontrolowany dostęp do folderów”) nie pozwala programowi zapisywać w Dokumentach. Komunikat mówi, gdzie
+  zezwolić aplikacji, albo wybierz w Ustawieniach folder kopii poza Dokumentami.
+- Modele okuć pochodzą z Twojej paczki z Blum e-services i powstają na Twoim komputerze: ParamStudio nie ma ich
+  w sobie.
 
 ## Ważne: to nie jest program producenta KD Max
 
