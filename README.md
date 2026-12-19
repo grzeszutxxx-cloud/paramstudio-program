@@ -83,9 +83,20 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
   tylko na rysunku 3D nie ma na nim plastikowej osłonki. Program wypisze w uwagach po otwarciu, np.
   „komponent ABD-KG …: w paczce Blum nie ma jego modelu, pominięty ⚠”. Tę uwagę można pominąć.
 - **Jeśli chcesz widzieć zaślepki w KD Max:** pobierz ten sam projekt drugi raz, w formacie
-  **„SketchUp (*.dae)”**, i zapisz go **obok paczki, pod tą samą nazwą**, np. `1-wiszacy-gorny.zip`
-  i `1-wiszacy-gorny.dae`. Gdy przeglądarka doda do nazwy „(1)”, usuń to. ParamStudio sam znajdzie ten plik przy
-  „Otwórz z Blum…” i weźmie z niego brakujące modele; wtedy uwagi o zaślepkach nie będzie.
+  **„SketchUp (*.dae)”**. Oba pliki zostaw osobno, tak jak przyszły z Blum, **w jednym folderze i pod tą samą
+  nazwą**, np. w Pobranych:
+
+  ```
+  Pobrane\
+     1-wiszacy-gorny.zip    ← paczka .bxf2 z Blum, nierozpakowana
+     1-wiszacy-gorny.dae    ← drugie pobranie, „SketchUp (*.dae)”
+  ```
+
+  Niczego nie pakujesz ani nie rozpakowujesz, a pliku `.dae` nigdzie w programie nie wskazujesz. Przy
+  „Otwórz z Blum…” wybierasz tylko `.zip`. ParamStudio sam zajrzy do tego folderu, znajdzie `.dae` o tej samej
+  nazwie i weźmie z niego brakujące modele; wtedy uwagi o zaślepkach nie będzie.
+  Gdy przeglądarka zapisze plik jako `1-wiszacy-gorny (1).dae`, usuń z nazwy „ (1)”, inaczej program go nie
+  znajdzie.
 
 **4. Otwarcie w ParamStudio**
 
