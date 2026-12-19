@@ -70,13 +70,22 @@ do KD Max jako modele 3D, więc widać je w szafce.
 - Przyjdzie plik `.zip`, np. `1-wiszacy-gorny.zip`. **Nie rozpakowuj go**: ParamStudio czyta zip. W środku jest
   plik `.bxf2` (płyty, okucia i ich położenie) i folder `cadData` z modelami 3D okuć.
 
-**3. Drugie pobranie: SketchUp (`.dae`), zalecane**
+**3. Plik SketchUp (`.dae`): niepotrzebny, tylko dla wyglądu zaślepek**
 
-- Pobierz ten sam projekt jeszcze raz, w formacie **„SketchUp (*.dae)”**.
-- Zapisz go **obok paczki, pod tą samą nazwą**: `1-wiszacy-gorny.zip` i `1-wiszacy-gorny.dae`. Gdy przeglądarka
-  doda „(1)” do nazwy, popraw ją.
-- Po co: w paczce `.bxf2` brakuje modeli niektórych części (np. zaślepek siłownika AVENTOS). ParamStudio bierze
-  je z pliku `.dae`. Bez niego szafka też się otworzy, tylko tych części nie będzie, a program to wypisze (⚠).
+Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
+
+- **Co jest w paczce `.bxf2`:** wszystkie płyty z wymiarami, położenie każdego okucia i modele 3D okuć
+  (siłowniki, zawiasy, prowadnice, szuflady). Z tego powstaje cała szafka: formatki, front i okucia na miejscu.
+- **Czego w niej brakuje:** modeli niektórych drobnych części z tworzywa. Na sprawdzonych szafkach były to tylko
+  **zaślepki siłownika AVENTOS HK top** (numer części ABD-KG, dwie na szafkę). Szafka z szufladami i zawiasami
+  miała w paczce wszystkie modele.
+- **Co to zmienia:** nic w formatkach, w froncie ani w położeniu okuć. Siłownik stoi w KD Max na swoim miejscu,
+  tylko na rysunku 3D nie ma na nim plastikowej osłonki. Program wypisze w uwagach po otwarciu, np.
+  „komponent ABD-KG …: w paczce Blum nie ma jego modelu, pominięty ⚠”. Tę uwagę można pominąć.
+- **Jeśli chcesz widzieć zaślepki w KD Max:** pobierz ten sam projekt drugi raz, w formacie
+  **„SketchUp (*.dae)”**, i zapisz go **obok paczki, pod tą samą nazwą**, np. `1-wiszacy-gorny.zip`
+  i `1-wiszacy-gorny.dae`. Gdy przeglądarka doda do nazwy „(1)”, usuń to. ParamStudio sam znajdzie ten plik przy
+  „Otwórz z Blum…” i weźmie z niego brakujące modele; wtedy uwagi o zaślepkach nie będzie.
 
 **4. Otwarcie w ParamStudio**
 
