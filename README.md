@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.5**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.6**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
