@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.9**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.5.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
@@ -43,7 +43,19 @@ pierwszym uruchomieniu okno otwiera się samo).
 9. **Zamknij KD Max** i kliknij „Wgraj do KD Max”. Program robi kopię zapasową i pisze WGRANE.
 10. **W KD Max** znajdź szafkę w wybranym katalogu, wstaw ją i zmień wymiary.
 
-Przy prawie każdym przycisku w programie jest mały „?” z opisem. Każdą zmianę cofa Ctrl+Z.
+Przy prawie każdym przycisku w programie jest mały „?” z opisem. Każdą zmianę cofa Ctrl+Z. Całą instrukcję
+programu, ze zrzutami okien, otwiera przycisk **„Instrukcja”** na pasku u góry.
+
+### Szafki rozmową z AI
+
+ParamStudio ma wbudowany serwer MCP: program AI może robić z nim szafki rozmową, np. „zrób szafkę stojącą
+800 × 720 × 528 z dwojgiem drzwi i dwiema półkami i pokaż formatki”. AI zapisuje tylko do kopii; do KD Max
+wgrywasz sam. Podłączenie: „Ustawienia”, część „Połączenie z AI”:
+
+- **Claude Desktop**: przycisk „Podłącz do Claude Desktop”, potem zamknij Claude Desktop całkowicie i otwórz znowu.
+- **ChatGPT na komputerze z Windows**: przycisk „Kopiuj dla ChatGPT”, w ChatGPT Ustawienia → MCP servers →
+  Add server, rodzaj STDIO, wpisz nazwę, polecenie i argument ze skopiowanego tekstu, Save i Restart.
+  ChatGPT w przeglądarce i na telefonie programu z komputera nie uruchomi.
 
 ### Nowa wersja
 
