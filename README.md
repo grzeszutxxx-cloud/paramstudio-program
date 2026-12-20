@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.8**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.4.9**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
@@ -12,9 +12,10 @@ płyt dla KD Max, bez ręcznego wpisywania wzorów w edytorze parametrycznym. Go
 biblioteki i katalogu KD Max, a stamtąd, po zamknięciu KD Max, do Twojego KD Max. Na dole okna na bieżąco widać
 listę formatek (wymiary, sztuki, okleina).
 
-Front szuflady może dostać **szufladę systemową**: Blum Tandembox Antaro (z Twojej biblioteki KD Max) albo
-GTV AXIS PRO (szuflada A, B, C, D z dnem i tyłem z płyty 16 i modelami boków). Długość szuflady KD Max dobiera sam
-z głębokości szafki.
+Front szuflady może dostać **szufladę systemową**: najpierw system, potem rodzaj szuflady. Blum Tandembox Antaro
+i Blum Legrabox (z Twojej biblioteki KD Max) albo GTV AXIS PRO (szuflada A, B, C, D z dnem i tyłem z płyty 16
+i modelami boków). Długość szuflady KD Max dobiera sam z głębokości szafki. Gdy szuflada nie mieści się za frontem
+(wchodzi w trawers, wieniec, półkę albo w szufladę wyżej), program ostrzega: „ma kolizję, za wysoka o … mm”.
 
 Szafkę można też **wczytać z Blum e-services**: eksport „*.bxf2” (paczka `.zip`) otwierasz przyciskiem
 „Otwórz z Blum…”. Płyty i okucia (np. AVENTOS) stają jak w Blum, okucia trafiają do KD Max jako modele 3D,
