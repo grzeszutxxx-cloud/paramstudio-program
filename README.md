@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.6.0**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.6.1**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
@@ -17,6 +17,7 @@ Front szuflady może dostać **szufladę systemową**: najpierw system, potem ro
 i Blum Legrabox (z Twojej biblioteki KD Max) albo GTV AXIS PRO (szuflada A, B, C, D z dnem i tyłem z płyty 16
 i modelami boków). Długość szuflady KD Max dobiera sam z głębokości szafki. Gdy szuflada nie mieści się za frontem
 (wchodzi w trawers, wieniec, półkę albo w szufladę wyżej), program ostrzega: „ma kolizję, za wysoka o … mm”.
+Skrzynkę szuflady widać na rysunkach i w 3D tuż za frontem (zielona przerywana ramka, długość jak w KD Max).
 
 Szafkę można też **wczytać z Blum e-services**: eksport „*.bxf2” (paczka `.zip`) otwierasz przyciskiem
 „Otwórz z Blum…”. Płyty i okucia (np. AVENTOS) stają jak w Blum, okucia trafiają do KD Max jako modele 3D,
@@ -37,7 +38,8 @@ pierwszym uruchomieniu okno otwiera się samo).
    szafka z Twojej biblioteki.
 4. **Popraw na rysunku**: przeciągnij płytę, kliknij liczbę wymiaru, żeby ją wpisać. Prawy przycisk na płycie:
    kółko z „Wyśrodkuj w poziomie”, „Wyśrodkuj w pionie” i przy froncie „Podziel front…”.
-5. **Kosz, szuflada, sprzęt**: kafelek „Obiekt z KD Max”, wyszukaj, „Wstaw”.
+5. **Kosz, szuflada, sprzęt**: kafelek „Obiekt z KD Max”, wyszukaj, „Wstaw”. Szuflada staje sama za frontem
+   szuflady, przyklejona do niego, i wysuwa się z nim.
 6. **Formatki** na dole okna: sprawdź wymiary i okleinę.
 7. **Zapisz plik**: plik roboczy `.json` do dalszej pracy.
 8. **Zapisz do KD Max**: kod, nazwa, katalog (4 poziomy), „Zapisz”. Powstaje kopia, KD Max się nie zmienia.
