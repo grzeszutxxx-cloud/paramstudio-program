@@ -3,14 +3,15 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.5.0**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.6.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
 Klocki przesuwa się i przykleja na rysunku do krawędzi szafki i innych płyt, a program sam pisze z tego wzory
 płyt dla KD Max, bez ręcznego wpisywania wzorów w edytorze parametrycznym. Gotowa szafka trafia do **kopii**
 biblioteki i katalogu KD Max, a stamtąd, po zamknięciu KD Max, do Twojego KD Max. Na dole okna na bieżąco widać
-listę formatek (wymiary, sztuki, okleina).
+listę formatek (wymiary, sztuki, okleina) z sumą (m² płyty, metry okleiny) i rysunkiem formatki, na którym okleinę
+włącza się klikiem w krawędź. Przycisk „3D” pokazuje szafkę w 3D, obracaną myszą.
 
 Front szuflady może dostać **szufladę systemową**: najpierw system, potem rodzaj szuflady. Blum Tandembox Antaro
 i Blum Legrabox (z Twojej biblioteki KD Max) albo GTV AXIS PRO (szuflada A, B, C, D z dnem i tyłem z płyty 16
@@ -25,7 +26,7 @@ a front liczy się z Twoich luzów z Ustawień. Opis krok po kroku: [Szafka z Bl
 
 ## Jak zacząć
 
-To samo, z większą ilością szczegółów, jest w programie: przycisk **„Jak zacząć”** na pasku u góry (przy
+To samo, z większą ilością szczegółów, jest w programie: **„Pomoc” → „Jak zacząć”** na pasku u góry (przy
 pierwszym uruchomieniu okno otwiera się samo).
 
 1. **Uruchom** `ParamStudio.exe`. Gdy Windows pokaże niebieskie okno ochrony: „Więcej informacji”, potem
@@ -43,8 +44,9 @@ pierwszym uruchomieniu okno otwiera się samo).
 9. **Zamknij KD Max** i kliknij „Wgraj do KD Max”. Program robi kopię zapasową i pisze WGRANE.
 10. **W KD Max** znajdź szafkę w wybranym katalogu, wstaw ją i zmień wymiary.
 
-Przy prawie każdym przycisku w programie jest mały „?” z opisem. Każdą zmianę cofa Ctrl+Z. Całą instrukcję
-programu, ze zrzutami okien, otwiera przycisk **„Instrukcja”** na pasku u góry.
+Przy prawie każdym przycisku w programie jest mały „?” z opisem (F2 chowa znaki „?”, opis zostaje w dymku).
+Każdą zmianę cofa Ctrl+Z, Ctrl+S zapisuje plik. Całą instrukcję programu, ze zrzutami okien, otwiera
+**„Pomoc” → „Instrukcja”** albo klawisz F1, a listę skrótów „Pomoc” → „Skróty klawiszowe”.
 
 ### Szafki rozmową z AI
 
@@ -126,7 +128,7 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
   się z wymiarami W, D, H w KD Max.
 - **Front** z luzów z Ustawień. Front stoi przy korpusie (w Blum bywa odsunięty o 1,5 mm). Okucia przykręcone do
   frontu przesuwają się razem z nim. Otwieranie: AVENTOS = do góry, szuflady = szuflada.
-- **Okucia** w zakładce „Wyposażenie” pod formatkami, każde z modelem 3D (`.mrm`) i obrazkiem podglądu.
+- **Okucia** w zakładce „Wyposażenie” w prawym panelu, każde z modelem 3D (`.mrm`) i obrazkiem podglądu.
   Modele leżą w `Dokumenty\ParamStudio\modele_blum`. Ta sama część obrócona inaczej to osobny model, bo KD Max nie
   obraca akcesoriów.
 
