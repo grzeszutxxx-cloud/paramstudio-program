@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.6.1**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.7.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
@@ -23,6 +23,12 @@ Szafkę można też **wczytać z Blum e-services**: eksport „*.bxf2” (paczka
 „Otwórz z Blum…”. Płyty i okucia (np. AVENTOS) stają jak w Blum, okucia trafiają do KD Max jako modele 3D,
 a front liczy się z Twoich luzów z Ustawień. Opis krok po kroku: [Szafka z Blum e-services](#szafka-z-blum-e-services).
 
+**Akcesoria producentów** (Peka, GTV, Rejs i inni) dodasz z pobranego modelu 3D: kosze, cargo, szuflady, z kolorami
+i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
+[Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
+
+Przycisk **„Biblioteka”** otwiera gotowe szafki do obejrzenia i przerobienia: lamele, kosze Peka, szafki na okap.
+
 ![Główne okno ParamStudio: szafka dolna z jedną półką, zaznaczona półka](zrzuty/glowne_okno.png)
 
 ## Jak zacząć
@@ -39,7 +45,7 @@ pierwszym uruchomieniu okno otwiera się samo).
 4. **Popraw na rysunku**: przeciągnij płytę, kliknij liczbę wymiaru, żeby ją wpisać. Prawy przycisk na płycie:
    kółko z „Wyśrodkuj w poziomie”, „Wyśrodkuj w pionie” i przy froncie „Podziel front…”.
 5. **Kosz, szuflada, sprzęt**: kafelek „Obiekt z KD Max”, wyszukaj, „Wstaw”. Szuflada staje sama za frontem
-   szuflady, przyklejona do niego, i wysuwa się z nim.
+   szuflady, przyklejona do niego, i wysuwa się z nim. Nie ma tego w KD Max? Dodaj model z pliku producenta.
 6. **Formatki** na dole okna: sprawdź wymiary i okleinę.
 7. **Zapisz plik**: plik roboczy `.json` do dalszej pracy.
 8. **Zapisz do KD Max**: kod, nazwa, katalog (4 poziomy), „Zapisz”. Powstaje kopia, KD Max się nie zmienia.
@@ -155,6 +161,96 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
   zezwolić aplikacji, albo wybierz w Ustawieniach folder kopii poza Dokumentami.
 - Modele okuć pochodzą z Twojej paczki z Blum e-services i powstają na Twoim komputerze: ParamStudio nie ma ich
   w sobie.
+
+## Akcesoria Peka, GTV i innych producentów
+
+Kosz, szufladę, cargo albo inne akcesorium, którego nie ma w Twoim KD Max, dodasz z modelu 3D ze strony producenta.
+Plik pobierasz sam w przeglądarce (strony producentów nie pozwalają na to programom), resztę robi ParamStudio.
+
+**Jaki plik pobrać**
+
+| Producent | Pobierz | Uwagi |
+| --- | --- | --- |
+| Peka | **OBJ**, „Model zamknięty” | „Model otwarty” nie jest potrzebny |
+| GTV | **STP** | ma kolory i jednostki; za pierwszym razem GTV prosi o wypełnienie formularza |
+| Rejs i inni | **STP** albo **OBJ**, może być też DAE | wybierz model zamknięty |
+
+Program czyta **OBJ, DAE, STP / STEP** i paczkę **ZIP** z takim plikiem. Nie czyta DWG, DXF, IGS, X_T, SKP, FBX ani 3DS.
+
+**Krok po kroku (każdy producent)**
+
+1. **Przygotuj szafkę.** „Nowa szafka” albo „Otwórz”. Ustaw wymiary i drzwi albo front szuflady. Półki, które będą
+   przeszkadzać koszowi, od razu daj na 0.
+2. Z lewej strony kliknij kafelek **„Obiekt z KD Max”**. W polu „Szukaj” wpisz, czego szukasz, np. `cargo 150`.
+   Jeśli KD Max to ma, kliknij pozycję i „Wstaw”: plik od producenta nie jest potrzebny.
+3. Gdy w KD Max tego nie ma, pod drzewem kliknij:
+   - **„Szukaj w Peka”**: przeglądarka otworzy stronę Peki i poszuka słów z pola „Szukaj”. Wejdź w produkt, otwórz
+     „Modele 3D” i przy „Model zamknięty” kliknij „pobierz” w wierszu **OBJ**.
+   - **„Szukaj w GTV”**: otworzy się strona z bryłami GTV. Rozwiń kategorię (Ctrl+F szuka na stronie) i pobierz
+     plik **STP**.
+   - **inny producent**: znajdź model na jego stronie, pobierz go i kliknij **„Dodaj model z pliku…”**.
+4. Okno „Obiekt z KD Max” **zostaw otwarte**. Program zauważy nowy plik w folderze Pobrane i sam go otworzy w oknie
+   **„Model z pliku”**. Plik pobrany wcześniej otwierasz przyciskiem „Dodaj model z pliku…”.
+5. **Sprawdź wymiar** (szerokość × głębokość × wysokość) z kartą produktu. Plik OBJ nie mówi, w jakiej jest
+   jednostce, więc program ją zgaduje. Gdy wymiar jest zły, zmień „Jednostka w pliku”.
+6. **Ustaw przodem.** Przeciągnięcie myszą obraca tylko podgląd. Gdy model stoi źle, użyj przycisków „Obróć”,
+   „Przewróć” i „Na bok”.
+7. **Kolory.** STP i DAE zwykle mają kolory, OBJ zwykle nie. Kliknij część (Ctrl+klik dodaje następną, „Zaznacz
+   wszystko” bierze cały model) i kliknij kolor. Przezroczystość do KD Max nie przechodzi.
+8. **„Wysuwa się”**, jak akcesorium ma się ruszać:
+   - **„nie, stoi w szafce”**: np. wkład, kosz stały,
+   - **„z frontem …”**: cargo i szuflady. Model staje za frontem na dnie szafki i jedzie z nim. Gdy front jest
+     drzwiami, program ustawi mu Otwieranie: szuflada,
+   - **„obraca się z drzwiami …”**: kosze wiszące na drzwiach.
+9. **Prowadnice.** Zaznacz części przykręcone do szafki i kliknij **„Zostaje w szafce”** (zrobią się zielone).
+   Suwakiem **„Wysuń”** sprawdź, co pojedzie. Środkowa szyna nie wysuwa się do połowy jak prawdziwa: albo zostaje,
+   albo jedzie cała. Gdy w paczce ZIP jest model zamknięty i wysunięty (Peka: `…_Z` i `…_W`), program bierze
+   zamknięty, ustawia go przodem i sam zaznacza prowadnice.
+10. Kliknij **„Dodaj do szafki”**. Położenie popraw na rysunku, np. cargo z prowadnicą przy boku dosuń do boku.
+11. **Sprawdź ⚠.** „nachodzi na …” znaczy, że model wchodzi w płytę: usuń półkę, powiększ szafkę albo przesuń model.
+12. **„Zapisz do KD Max”**, zamknij KD Max i kliknij **„Wgraj do KD Max”**. Model trafia do KD Max razem z szafką,
+    do katalogu ParamStudio / Modele z pliku.
+
+**Kosze Tandem z Peki**
+
+Tandem ma kosze na drzwiach i kosze w szafce, które wyjeżdżają po otwarciu drzwi. Program ustawia go sam.
+
+1. Na stronie Peki pobierz **OBJ** z części **„Model zamknięty”**. W nazwie pliku musi być słowo **„tandem”**, bo po
+   nim program go poznaje. Gdy go nie ma, zmień nazwę, np. na `TANDEM_600.obj`.
+2. Zrób szafkę z **jednymi drzwiami na zawiasach** (nie z szufladą) i **0 półek**. Wymiary, przy których sprawdzone
+   modele mieszczą się w szafce z płyty 18 (głębokość z frontem 18):
+
+   | Model | Szerokość szafki | Głębokość od | Wysokość od | „Odległość wysunięcia” |
+   | --- | --- | --- | --- | --- |
+   | Tandem III Classic 450 / 1700 | 450 | 517 | 1728 | 206 |
+   | Tandem III Classic 600 / 1700 | 600 | 511 | 1728 | 201 |
+   | Tandem Arena Style 600 / 1700 | 600 | 500 | 1686 | 187 |
+
+   Liczby są z modeli 3D. Wymiary do montażu bierz z karty Peki.
+3. Dodaj plik jak wyżej. W oknie „Model z pliku” ma się pojawić **„To Tandem: kosze z przodu obracają się
+   z drzwiami…”**. Podział jest już zrobiony: kosze na drzwiach, kosze wyjeżdżające (niebieskie), mocowania i szyna,
+   które zostają (zielone). Do drzwi lewych program odbija model sam. Sprawdź suwakiem „Wysuń”.
+4. Pokoloruj części, jeśli chcesz, i kliknij **„Dodaj do szafki”**. Gdy w szafce jest półka, w którą kosze wchodzą,
+   program zapyta: **„Usuń półkę”** albo „Zostaw półkę”.
+5. W szafce jest też mały front 20 × 20 × 1 **„Wysuw …”**. Na nim KD Max wysuwa kosze. **Nie kasuj go i nie
+   zamawiaj.** W formatkach ParamStudio go nie ma, ale KD Max może go pokazać na liście frontów.
+6. Zapisz i wgraj do KD Max. Przy otwieraniu szafki w oknie „Otwórz drzwi lub szufladę” wpisz **„Odległość
+   wysunięcia”** z tabeli (KD Max podpowiada 200 i nie zapamiętuje tej liczby w szafce). Wtedy przód koszy staje
+   równo z przodem szafki. Dla innych modeli program podaje tę liczbę w oknie „Model z pliku” i na dole okna po dodaniu.
+
+Kosze na drzwiach i wyjazd koszy były sprawdzone w KD Max na Tandem III Classic 450. Pozostałe dwa są sprawdzone
+w ParamStudio. Gdy zobaczysz ⚠ „To wygląda na Tandem, ale nie rozpoznałem jego układu”, obróć model koszami
+drzwiowymi do przodu i zaznacz części sam: „Zostaje w szafce” i „Wyjeżdża z szafki”.
+
+**Gdy coś nie wychodzi**
+
+- **Program nie zauważył pliku**: przeglądarka zapisała go poza folderem Pobrane. Użyj „Dodaj model z pliku…”.
+- **„formatu … program nie czyta”**: pobierz ten sam model jako OBJ albo STP.
+- **„Model jest większy niż szafka”**: sprawdź jednostkę, potem czy model nie stoi bokiem, na końcu wymiary szafki.
+- **Nie ma na liście „obraca się z drzwiami”**: w szafce nie ma drzwi na zawiasach, dodaj je.
+
+Modele są własnością producentów: używaj ich w swoich projektach i nie rozdawaj dalej. ParamStudio ich nie zawiera,
+wczytuje tylko plik, który sam pobierzesz. Wymiary do wiercenia bierz z karty produktu, nie z modelu.
 
 ## Ważne: to nie jest program producenta KD Max
 
