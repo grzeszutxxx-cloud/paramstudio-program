@@ -6,6 +6,8 @@
 (Windows, nic nie trzeba instalować). Obecna wersja: **0.7.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
+Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
+
 Szafkę składa się z klocków: płyta pionowa (jak bok), pozioma (jak dno, półka), frontalna (jak HDF), front.
 Klocki przesuwa się i przykleja na rysunku do krawędzi szafki i innych płyt, a program sam pisze z tego wzory
 płyt dla KD Max, bez ręcznego wpisywania wzorów w edytorze parametrycznym. Gotowa szafka trafia do **kopii**
@@ -30,6 +32,39 @@ i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sa
 Przycisk **„Biblioteka”** otwiera gotowe szafki do obejrzenia i przerobienia: lamele, kosze Peka, szafki na okap.
 
 ![Główne okno ParamStudio: szafka dolna z jedną półką, zaznaczona półka](zrzuty/glowne_okno.png)
+
+## Czy to bezpieczne?
+
+**Dlaczego Windows ostrzega?** Plik `ParamStudio.exe` nie ma płatnego podpisu cyfrowego, więc Windows nie rozpoznaje
+wydawcy i pokazuje niebieskie okno. Samo ostrzeżenie nie znaczy, że Windows znalazł wirusa. Program robi FORNIX,
+stolarnia: [fornix.pl](https://fornix.pl).
+
+**Pobieraj tylko z tej strony.** Pliku z innego miejsca nie uruchamiaj.
+
+**Co program zmienia w KD Max?** Nic, dopóki sam nie wgrasz szafki przyciskiem „Wgraj do KD Max” albo plikiem
+`wgraj.bat`. Wtedy zmienia dwa pliki, bibliotekę i katalog (`SelfParamUnit.lib` i `YF_Catalog.Lib`), i dokłada
+brakujące modele 3D. Przed wgraniem zapisuje oba pliki w folderze `przed_wgraniem`, obok kopii szafki. Gdy KD Max
+jest otwarty, niczego nie wgrywa.
+
+**Co jeszcze zapisuje?**
+
+- ustawienia, listę ostatnich szafek i dziennik błędów w `%APPDATA%\ParamStudio`,
+- kopie dla KD Max w `Dokumenty\ParamStudio` (folder zmienisz w Ustawieniach),
+- szafki `.json` tam, gdzie wskażesz,
+- wpis w ustawieniach Claude Desktop, tylko gdy klikniesz „Podłącz do Claude Desktop”.
+
+**Czy łączy się z internetem?** Tylko w jednym celu: przy starcie i po kliknięciu „Sprawdź aktualizację” pyta GitHub
+o numer najnowszej wersji. Wysyła nazwę programu i numer swojej wersji. Nie wysyła Twoich szafek, ustawień ani
+plików. Linki otwiera w Twojej przeglądarce.
+
+**Czy pobrany plik jest oryginalny?** Uruchom PowerShell i wklej:
+
+```powershell
+Get-FileHash "$HOME\Downloads\ParamStudio.exe"
+```
+
+Wynik w polu „Hash” porównaj z SHA-256 w opisie wydania, z którego pobrałeś plik. Wielkość liter nie ma znaczenia.
+Inny wynik: usuń plik i pobierz jeszcze raz.
 
 ## Jak zacząć
 
