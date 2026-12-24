@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.7.0**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
@@ -21,11 +21,16 @@ i modelami boków). Długość szuflady KD Max dobiera sam z głębokości szafk
 (wchodzi w trawers, wieniec, półkę albo w szufladę wyżej), program ostrzega: „ma kolizję, za wysoka o … mm”.
 Skrzynkę szuflady widać na rysunkach i w 3D tuż za frontem (zielona przerywana ramka, długość jak w KD Max).
 
-Szafkę można też **wczytać z Blum e-services**: eksport „*.bxf2” (paczka `.zip`) otwierasz przyciskiem
-„Otwórz z Blum…”. Płyty i okucia (np. AVENTOS) stają jak w Blum, okucia trafiają do KD Max jako modele 3D,
-a front liczy się z Twoich luzów z Ustawień. Opis krok po kroku: [Szafka z Blum e-services](#szafka-z-blum-e-services).
+Przycisk **„Pobierz obiekt”** zbiera w jednym oknie wszystko, co można wziąć z zewnątrz: szafkę z Twojego KD Max,
+całą szafkę z Blum e-services i pojedyncze elementy (Peka, GTV, Hettich albo plik z dysku).
 
-**Akcesoria producentów** (Peka, GTV, Rejs i inni) dodasz z pobranego modelu 3D: kosze, cargo, szuflady, z kolorami
+![Okno Pobierz obiekt: sześć kafelków](zrzuty/pobierz_obiekt.png)
+
+**Cała szafka z Blum e-services** (eksport „*.bxf2”, paczka `.zip`): płyty i okucia (np. AVENTOS, szuflady) stają jak
+w Blum, okucia trafiają do KD Max jako modele 3D w kolorach z Blum, a front liczy się z Twoich luzów z Ustawień.
+Szufladę program rozpoznaje sam: wysuwa się cała, razem z szynami prowadnic. Opis krok po kroku: [Szafka z Blum e-services](#szafka-z-blum-e-services).
+
+**Akcesoria producentów** (Peka, GTV, Hettich, Rejs i inni) dodasz z pobranego modelu 3D: kosze, cargo, szuflady, z kolorami
 i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
 [Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
 
@@ -55,7 +60,8 @@ jest otwarty, niczego nie wgrywa.
 
 **Czy łączy się z internetem?** Tylko w jednym celu: przy starcie i po kliknięciu „Sprawdź aktualizację” pyta GitHub
 o numer najnowszej wersji. Wysyła nazwę programu i numer swojej wersji. Nie wysyła Twoich szafek, ustawień ani
-plików. Linki otwiera w Twojej przeglądarce.
+plików. Strony producentów i inne linki otwiera w Twojej przeglądarce, a pliki pobierasz sam. W folderze Pobrane
+program niczego nie zapisuje: czeka tam na plik, który pobierasz, i szuka paczki Blum do poprawienia starszej szafki.
 
 **Czy pobrany plik jest oryginalny?** Uruchom PowerShell i wklej:
 
@@ -75,12 +81,14 @@ pierwszym uruchomieniu okno otwiera się samo).
    „Uruchom mimo to” (napisy mogą się trochę różnić w zależności od wersji Windows).
 2. **Ustawienia** (zębatka): Folder KD Max, zwykle `C:\KDMax`; pod polem musi być „✓ biblioteka i katalog KD Max
    znalezione w kitdat”. Wpisz też dopisek do kodu szafki, np. nazwę firmy. „Zapisz”.
-3. **Nowa szafka**: rodzaj, wymiary, plecy, drzwi albo szuflady, półki, „Utwórz”. Albo „Z KD Max”: gotowa
-   szafka z Twojej biblioteki.
+3. **Nowa szafka**: rodzaj, wymiary, plecy, drzwi albo szuflady, półki, „Utwórz”. Albo „Pobierz obiekt”:
+   gotowa szafka z Twojego KD Max albo z Blum e-services.
 4. **Popraw na rysunku**: przeciągnij płytę, kliknij liczbę wymiaru, żeby ją wpisać. Prawy przycisk na płycie:
-   kółko z „Wyśrodkuj w poziomie”, „Wyśrodkuj w pionie” i przy froncie „Podziel front…”.
+   kółko z „Wyśrodkuj w poziomie”, „Wyśrodkuj w pionie”, „Powiel”, „Usuń”, a przy froncie „Podziel front…”
+   i „Ukryj front”.
 5. **Kosz, szuflada, sprzęt**: kafelek „Obiekt z KD Max”, wyszukaj, „Wstaw”. Szuflada staje sama za frontem
-   szuflady, przyklejona do niego, i wysuwa się z nim. Nie ma tego w KD Max? Dodaj model z pliku producenta.
+   szuflady, przyklejona do niego, i wysuwa się z nim. Nie ma tego w KD Max? „Pobierz obiekt” i kafelek
+   producenta.
 6. **Formatki** na dole okna: sprawdź wymiary i okleinę.
 7. **Zapisz plik**: plik roboczy `.json` do dalszej pracy.
 8. **Zapisz do KD Max**: kod, nazwa, katalog (4 poziomy), „Zapisz”. Powstaje kopia, KD Max się nie zmienia.
@@ -150,16 +158,19 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
      1-wiszacy-gorny.dae    ← drugie pobranie, „SketchUp (*.dae)”
   ```
 
-  Niczego nie pakujesz ani nie rozpakowujesz, a pliku `.dae` nigdzie w programie nie wskazujesz. Przy
-  „Otwórz z Blum…” wybierasz tylko `.zip`. ParamStudio sam zajrzy do tego folderu, znajdzie `.dae` o tej samej
+  Niczego nie pakujesz ani nie rozpakowujesz, a pliku `.dae` nigdzie w programie nie wskazujesz, wybierasz
+  tylko `.zip`. ParamStudio sam zajrzy do tego folderu, znajdzie `.dae` o tej samej
   nazwie i weźmie z niego brakujące modele; wtedy uwagi o zaślepkach nie będzie.
   Gdy przeglądarka zapisze plik jako `1-wiszacy-gorny (1).dae`, usuń z nazwy „ (1)”, inaczej program go nie
   znajdzie.
 
 **4. Otwarcie w ParamStudio**
 
-1. Kliknij małą **strzałkę obok przycisku „Otwórz”** i wybierz **„Otwórz z Blum…”**.
-2. Wskaż paczkę `.zip`.
+1. Kliknij u góry **„Pobierz obiekt”** i kafelek **„Pobierz całą szafkę z okuciami z BLUM e-services”**. Program
+   otworzy stronę Blum i napisze, jaki plik pobrać. Kartka z tym napisem zostaje na wierzchu, także nad
+   przeglądarką.
+2. Pobraną paczkę z folderu Pobrane program otworzy sam. Paczkę, którą już masz, wskażesz przyciskiem
+   **„Mam już paczkę, wskażę plik…”**.
 3. Wybierz rodzaj szafki: **stojąca**, **wisząca** albo **wysoka**. Od tego zależy górny luz frontu (do blatu albo
    do blendy górnej).
 4. Okno z uwagami pokazuje, co program zrobił inaczej niż Blum, np. „front z Blum 672 × 359, wg Ustawień
@@ -171,7 +182,12 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
   się z wymiarami W, D, H w KD Max.
 - **Front** z luzów z Ustawień. Front stoi przy korpusie (w Blum bywa odsunięty o 1,5 mm). Okucia przykręcone do
   frontu przesuwają się razem z nim. Otwieranie: AVENTOS = do góry, szuflady = szuflada.
-- **Okucia** w zakładce „Wyposażenie” w prawym panelu, każde z modelem 3D (`.mrm`) i obrazkiem podglądu.
+- **Szuflady** wysuwają się w KD Max w całości: z frontem jedzie dno, ścianka tylna, boki, mocowania, zaślepki
+  i szyny prowadnic. Profile przykręcone do boków zostają w szafce. Uwagi po otwarciu wypisują, co jedzie, a co stoi.
+  Szuflada wewnętrzna jedzie na małym froncie 20 × 20 × 1 schowanym w jej ściance tylnej: KD Max może go pokazać
+  na liście frontów, nie zamawiaj go.
+- **Okucia** w zakładce „Wyposażenie” w prawym panelu, każde z modelem 3D (`.mrm`), kolorami z Blum
+  i obrazkiem podglądu. Płyty i fronty dostają kolor w KD Max.
   Modele leżą w `Dokumenty\ParamStudio\modele_blum`. Ta sama część obrócona inaczej to osobny model, bo KD Max nie
   obraca akcesoriów.
 
@@ -187,11 +203,17 @@ Sama paczka `.bxf2` wystarcza. Drugiego pobrania nie trzeba.
 
 **Dobrze wiedzieć**
 
-- Sprawdzone w KD Max na szafce wiszącej z AVENTOS HK top. Inne okucia Blum otwierają się tak samo, ale nie
-  każde było oglądane w KD Max: obejrzyj szafkę po wstawieniu.
+- **Otwieranie szuflady w KD Max:** w oknie „Otwórz drzwi lub szufladę” wpisz „Odległość wysunięcia” trochę mniejszą
+  niż długość prowadnicy, np. 390 przy prowadnicy 400. Przy większej liczbie szyna odjedzie od profilu w szafce.
+- **Szafka z Blum zapisana wersją starszą niż 0.8.0:** otwórz jej plik `.json`, a program sam poprawi szuflady, szyny
+  i kolory okuć. Potrzebuje do tego paczki `.zip` z Blum, najlepiej w folderze Pobrane. Twoje zmiany zostają. Potem
+  zapisz szafkę do KD Max pod nowym kodem i wstaw ją do projektu na nowo.
+- Sprawdzone w KD Max: szafka wisząca z AVENTOS HK top i szafka pod piekarnik z szufladą LEGRABOX.
+  ⚠ Szuflada wewnętrzna z LEGRABOX lub MERIVOBOX nie była jeszcze oglądana w KD Max. Inne okucia Blum otwierają się
+  tak samo, ale nie każde było oglądane: obejrzyj szafkę po wstawieniu.
 - Płyty o grubości, dla której Twój zestaw oklejania nie ma reguły (np. plecy 18 mm z Blum), dostają ⚠ przy
   okleinie: ustaw ją ręcznie w tabeli formatek.
-- Gdy po „Otwórz z Blum…” pojawi się komunikat o zablokowanym zapisie, to zwykle Windows Defender
+- Gdy pojawi się komunikat o zablokowanym zapisie, to zwykle Windows Defender
   („Kontrolowany dostęp do folderów”) nie pozwala programowi zapisywać w Dokumentach. Komunikat mówi, gdzie
   zezwolić aplikacji, albo wybierz w Ustawieniach folder kopii poza Dokumentami.
 - Modele okuć pochodzą z Twojej paczki z Blum e-services i powstają na Twoim komputerze: ParamStudio nie ma ich
@@ -208,9 +230,21 @@ Plik pobierasz sam w przeglądarce (strony producentów nie pozwalają na to pro
 | --- | --- | --- |
 | Peka | **OBJ**, „Model zamknięty” | „Model otwarty” nie jest potrzebny |
 | GTV | **STP** | ma kolory i jednostki; za pierwszym razem GTV prosi o wypełnienie formularza |
+| Hettich | **STEP AP214 (3D)** | w sklepie Hettich: „Hettich CAD”, „CAD”, „Dodaj formaty CAD”; paczka DWG/DXF się nie nadaje |
 | Rejs i inni | **STP** albo **OBJ**, może być też DAE | wybierz model zamknięty |
 
-Program czyta **OBJ, DAE, STP / STEP** i paczkę **ZIP** z takim plikiem. Nie czyta DWG, DXF, IGS, X_T, SKP, FBX ani 3DS.
+Program czyta **STEP (STP), IGES (IGS), OBJ, DAE, 3DS, STL, GLB, GLTF, 3MF** i paczkę **ZIP** z takim plikiem:
+
+| Format | Kolory | Jednostka |
+| --- | --- | --- |
+| STP / STEP, DAE | tak, jeśli są w pliku | z pliku |
+| GLB / GLTF, 3MF | tak, jeśli są w pliku | z pliku |
+| OBJ, 3DS | OBJ z plikiem `.mtl`, 3DS tak | sprawdzasz wymiar |
+| IGS / IGES | nie, kolorujesz sam | z pliku |
+| STL | nie, kolorujesz sam | sprawdzasz wymiar |
+
+Nie czyta DWG, DXF, X_T, SKP ani FBX. Gdy masz wybór, bierz STEP. ⚠ IGES, 3DS, STL, GLB i 3MF nie były jeszcze
+sprawdzone w samym KD Max.
 
 **Krok po kroku (każdy producent)**
 
@@ -218,19 +252,22 @@ Program czyta **OBJ, DAE, STP / STEP** i paczkę **ZIP** z takim plikiem. Nie cz
    przeszkadzać koszowi, od razu daj na 0.
 2. Z lewej strony kliknij kafelek **„Obiekt z KD Max”**. W polu „Szukaj” wpisz, czego szukasz, np. `cargo 150`.
    Jeśli KD Max to ma, kliknij pozycję i „Wstaw”: plik od producenta nie jest potrzebny.
-3. Gdy w KD Max tego nie ma, pod drzewem kliknij:
-   - **„Szukaj w Peka”**: przeglądarka otworzy stronę Peki i poszuka słów z pola „Szukaj”. Wejdź w produkt, otwórz
-     „Modele 3D” i przy „Model zamknięty” kliknij „pobierz” w wierszu **OBJ**.
-   - **„Szukaj w GTV”**: otworzy się strona z bryłami GTV. Rozwiń kategorię (Ctrl+F szuka na stronie) i pobierz
-     plik **STP**.
-   - **inny producent**: znajdź model na jego stronie, pobierz go i kliknij **„Dodaj model z pliku…”**.
-4. Okno „Obiekt z KD Max” **zostaw otwarte**. Program zauważy nowy plik w folderze Pobrane i sam go otworzy w oknie
-   **„Model z pliku”**. Plik pobrany wcześniej otwierasz przyciskiem „Dodaj model z pliku…”.
-5. **Sprawdź wymiar** (szerokość × głębokość × wysokość) z kartą produktu. Plik OBJ nie mówi, w jakiej jest
-   jednostce, więc program ją zgaduje. Gdy wymiar jest zły, zmień „Jednostka w pliku”.
+3. Gdy w KD Max tego nie ma, kliknij u góry **„Pobierz obiekt”** i wybierz kafelek producenta. Program otworzy stronę
+   i napisze, jaki plik pobrać:
+   - **Peka**: wejdź w produkt, otwórz „Modele 3D” i przy „Model zamknięty” kliknij „pobierz” w wierszu **OBJ**.
+   - **GTV**: otworzy się strona z bryłami. Rozwiń kategorię (Ctrl+F szuka na stronie) i pobierz plik **STP**.
+   - **Hettich**: otworzy się sklep. Znajdź produkt, kliknij „Hettich CAD”, potem „CAD” i „Dodaj formaty CAD”,
+     wybierz **STEP AP214 (3D)** i pobierz.
+   - **inny producent**: znajdź model na jego stronie, pobierz go i kliknij kafelek **„Inny z pliku”**.
+
+   Te same przyciski są w oknie „Obiekt z KD Max” pod drzewem. „Szukaj w Peka” szuka tam od razu słów z pola „Szukaj”.
+4. Okno „Pobierz obiekt” **zostaw otwarte**. Program zauważy nowy plik w folderze Pobrane i sam go otworzy w oknie
+   **„Model z pliku”**. Plik pobrany wcześniej otwierasz kafelkiem „Inny z pliku”.
+5. **Sprawdź wymiar** (szerokość × głębokość × wysokość) z kartą produktu. Pliki OBJ, 3DS i STL nie
+   mówią, w jakiej są jednostce, więc program ją zgaduje. Gdy wymiar jest zły, zmień „Jednostka w pliku”.
 6. **Ustaw przodem.** Przeciągnięcie myszą obraca tylko podgląd. Gdy model stoi źle, użyj przycisków „Obróć”,
    „Przewróć” i „Na bok”.
-7. **Kolory.** STP i DAE zwykle mają kolory, OBJ zwykle nie. Kliknij część (Ctrl+klik dodaje następną, „Zaznacz
+7. **Kolory.** STP i DAE zwykle mają kolory, OBJ zwykle nie, STL i IGES nigdy. Kliknij część (Ctrl+klik dodaje następną, „Zaznacz
    wszystko” bierze cały model) i kliknij kolor. Przezroczystość do KD Max nie przechodzi.
 8. **„Wysuwa się”**, jak akcesorium ma się ruszać:
    - **„nie, stoi w szafce”**: np. wkład, kosz stały,
@@ -279,8 +316,10 @@ drzwiowymi do przodu i zaznacz części sam: „Zostaje w szafce” i „Wyjeżd
 
 **Gdy coś nie wychodzi**
 
-- **Program nie zauważył pliku**: przeglądarka zapisała go poza folderem Pobrane. Użyj „Dodaj model z pliku…”.
-- **„formatu … program nie czyta”**: pobierz ten sam model jako OBJ albo STP.
+- **Program nie zauważył pliku**: przeglądarka zapisała go poza folderem Pobrane. Użyj kafelka „Inny z pliku”.
+- **„formatu … program nie czyta”**: pobierz ten sam model jako STP albo OBJ.
+- **„Paczka z Blum”**: plik ma całą szafkę, nie jeden element. Wybierz „Otwórz całą szafkę” albo „Weź z niej jedno
+  okucie”.
 - **„Model jest większy niż szafka”**: sprawdź jednostkę, potem czy model nie stoi bokiem, na końcu wymiary szafki.
 - **Nie ma na liście „obraca się z drzwiami”**: w szafce nie ma drzwi na zawiasach, dodaj je.
 
