@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.1**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.2**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
@@ -63,6 +63,7 @@ a pliku `wgraj.bat` zapisanego starszą wersją używaj tylko przy zamkniętym K
 o numer najnowszej wersji. Wysyła nazwę programu i numer swojej wersji. Nie wysyła Twoich szafek, ustawień ani
 plików. Strony producentów i inne linki otwiera w Twojej przeglądarce, a pliki pobierasz sam. W folderze Pobrane
 program niczego nie zapisuje: czeka tam na plik, który pobierasz, i szuka paczki Blum do poprawienia starszej szafki.
+Błędów też sam nie wysyła: „Zgłoś błąd” otwiera wypełnione zgłoszenie w przeglądarce, a wysyłasz je Ty.
 
 **Czy pobrany plik jest oryginalny?** Uruchom PowerShell i wklej:
 
@@ -326,6 +327,18 @@ drzwiowymi do przodu i zaznacz części sam: „Zostaje w szafce” i „Wyjeżd
 
 Modele są własnością producentów: używaj ich w swoich projektach i nie rozdawaj dalej. ParamStudio ich nie zawiera,
 wczytuje tylko plik, który sam pobierzesz. Wymiary do wiercenia bierz z karty produktu, nie z modelu.
+
+## Zgłaszanie błędów
+
+W programie kliknij „Pomoc” → **„Zgłoś błąd”** (od wersji 0.8.2). Po błędzie taki sam przycisk pojawia się na dole okna.
+Napisz, co robiłeś, krok po kroku. Program dołączy swoją wersję, wersję Windows i ostatni zapisany błąd, a potem otworzy
+wypełnione zgłoszenie na tej stronie. Wysyłasz je sam, potrzebne jest darmowe konto na GitHubie.
+
+- **Bez konta na GitHubie:** kliknij „Kopiuj opis” i wklej go do wiadomości do autora: [fornix.pl](https://fornix.pl).
+- **Starsza wersja programu:** napisz zgłoszenie [na tej stronie](https://github.com/grzeszutxxx-cloud/paramstudio-program/issues)
+  i podaj wersję z okna „O programie”.
+- ⚠ **Zgłoszenia są publiczne.** Ścieżki i nazwy plików oraz nazwę użytkownika Windows program usuwa sam, resztę sprawdź.
+  Nie dołączaj plików KD Max ani projektów klientów.
 
 ## Ważne: to nie jest program producenta KD Max
 
