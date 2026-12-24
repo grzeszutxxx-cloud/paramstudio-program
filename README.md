@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.0**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.1**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
@@ -49,7 +49,8 @@ stolarnia: [fornix.pl](https://fornix.pl).
 **Co program zmienia w KD Max?** Nic, dopóki sam nie wgrasz szafki przyciskiem „Wgraj do KD Max” albo plikiem
 `wgraj.bat`. Wtedy zmienia dwa pliki, bibliotekę i katalog (`SelfParamUnit.lib` i `YF_Catalog.Lib`), i dokłada
 brakujące modele 3D. Przed wgraniem zapisuje oba pliki w folderze `przed_wgraniem`, obok kopii szafki. Gdy KD Max
-jest otwarty, niczego nie wgrywa.
+jest otwarty, niczego nie wgrywa. ⚠ Wersje starsze niż 0.8.1 nie rozpoznawały otwartego KD Max V6.1: pobierz nową,
+a pliku `wgraj.bat` zapisanego starszą wersją używaj tylko przy zamkniętym KD Max.
 
 **Co jeszcze zapisuje?**
 
