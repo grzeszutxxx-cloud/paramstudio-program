@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "wersja": "2026-12-27",
+ "tytul": "Szafki MERIVOBOX i GTV Vello",
+ "opis": "Szafki dolne, zlewowe i słupki z szufladami Blum MERIVOBOX oraz szafki z listwami GTV Vello i profilem GLAX: dolne, narożne, pod piekarnik, słupki, wiszące, na lodówkę i wysokie do poziomu blatu.",
+ "plik": "szafki_KDMax.zip",
+ "adres": "https://github.com/grzeszutxxx-cloud/paramstudio-program/releases/download/szafki-2026-12-27/szafki_KDMax.zip",
+ "rozmiar": 6884987,
+ "sha256": "f24ff7651bc03354a0299ae0245531ab78c3b300bef9ed580f01296111079926",
+ "zestawy": [
+  {
+   "nazwa": "Blum MERIVOBOX",
+   "szafek": 55
+  },
+  {
+   "nazwa": "GTV Vello",
+   "szafek": 192
+  }
+ ]
+}
