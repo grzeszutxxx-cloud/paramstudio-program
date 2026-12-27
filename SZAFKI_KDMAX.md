@@ -1,6 +1,6 @@
 # Gotowe szafki w KD Max: instrukcja
 
-Biblioteka z 2026-12-27 (wersja 2026-12-27.2): 263 szafki i słupki w katalogu KD Max.
+Biblioteka z 2026-12-27 (wersja 2026-12-27.3): 266 szafek, słupków i paneli w katalogu KD Max.
 
 - **Szuflady Blum MERIVOBOX** (55): szafki stojące, zlewowe i słupki, w zwykłym układzie z uchwytami.
 - **Listwy GTV Vello** (194): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
@@ -8,6 +8,7 @@ Biblioteka z 2026-12-27 (wersja 2026-12-27.2): 263 szafki i słupki w katalogu K
 - **Cargo i Tandem Peka** (6): cargo podblatowe, cargo wysokie i szafka Tandem, każda z uchwytem i z listwą Vello.
   Zestaw koszy dobiera się sam z szerokości szafki.
 - **Okapowe i narożne FORNIX** (8): szafki wiszące na okap teleskopowy i podszafkowy oraz narożne z blendą, z uchwytami.
+- **Panele podszafkowe z LED** (3): zwykły panel 18 pod szafki wiszące, prosty, L i U, z profilem LED wpuszczonym od spodu albo bez.
 
 Dla KD Max V6 PL ze standardową biblioteką.
 
@@ -33,6 +34,7 @@ KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia�
 | cargo wysokie i Tandem z uchwytem | 11: Szafki kominowe (Param) / 07: Kosz cargo i 08: Tandem |
 | szafki na okap | 09: Szafki wiszące (Param) / 01: Drzwi oraz 02: Uchylne, pozycje z dopiskiem FORNIX |
 | narożne z uchwytem | 08: Szafki stojące (Param) / 03: Narożne oraz 09: Szafki wiszące (Param) / 04: Narożne, z dopiskiem FORNIX |
+| zwykłe panele podszafkowe z LED | 09: Szafki wiszące (Param) / 07: Blenda i panel / 01: Blenda i panel / Panel podszafkowy |
 | wszystko z listwami Vello | 36b. Listwy GTV Vello |
 
 W gałęzi **36b**:
@@ -153,7 +155,26 @@ Płyty i profil łączą się w nim w rogu same, profil na ucios 45°.
 Długości licz tak jak w panelu prostym: bez grubości skrajnych boków. ⚠ Paneli L i U nikt jeszcze nie sprawdził na
 gotowej kuchni, więc obejrzyj róg w 3D i porównaj formatki.
 
-## 7. Cargo i Tandem Peka
+**Dwa proste panele w rogu** zamiast jednego L. Końce wybierasz w polach „Lewy” i „Prawy”:
+
+1. Pierwszy panel wstaw do samego rogu, a jego koniec w rogu ustaw na **„W rogu, płyta do ściany”**. Bez tego drugi panel się nie przyklei.
+2. W drugim panelu ustaw koniec w rogu na **„W rogu, płyta do drugiego panelu”**. Jego „Dł.” liczysz od przodu pierwszego panelu, nie od ściany.
+3. W obu wpisz „Gł.2”, czyli głębokość szafek z frontem na drugiej ścianie.
+4. Dosuń drugi panel do przodu pierwszego, przy samej ścianie. Przyklei się, a profil sam połączy się pod 45°.
+
+## 7. Zwykłe panele podszafkowe z LED
+
+Panel 18 na całą głębokość szafek z frontem, bez profilu GLAX od przodu. Wierzch panelu ma być na spodzie szafek.
+
+| pole | co wybierasz |
+| --- | --- |
+| LED | „Bez LED” albo profil GTV GLAX wpuszczany od spodu (22 × 6,2): srebrny, czarny, biały, szampan |
+| Miejsce LED | „Na środku” głębokości albo „Od przodu” |
+| Od przodu | odległość od przedniej krawędzi panelu do profilu, liczy się tylko przy „Od przodu” |
+
+Długości i głębokości w panelach L i U oraz dwa proste panele w rogu ustawia się tak samo jak w panelach GLAX (rozdział 6), tylko nic nie odejmuje się na skrajne boki.
+
+## 8. Cargo i Tandem Peka
 
 Wpisz szerokość szafki, a KD Max sam wstawi największy zestaw, który się w niej mieści.
 
@@ -182,7 +203,7 @@ Szafka węższa niż najmniejszy zestaw zostaje z samym frontem. Głębokość z
 - W cargo podblatowym prowadnice wysuwają się na rysunku razem z koszem. To tylko wygląd.
 - Wymiary do montażu i wiercenia bierz z karty Peki, nie z modelu 3D.
 
-## 8. Szafki na okap i narożne
+## 9. Szafki na okap i narożne
 
 - **Okap teleskopowy**: „Szafka wisząca, Okapowa…”, z drzwiami albo z frontem uchylnym. Wpisujesz wysokość listwy okapu
   i wysokość całego okapu, a szerokość na rurę w szafce z drzwiami.
@@ -191,7 +212,7 @@ Szafka węższa niż najmniejszy zestaw zostaje z samym frontem. Głębokość z
 
 Wymiary okapu bierz z jego karty.
 
-## 9. Aktualizacja
+## 10. Aktualizacja
 
 Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W oknie „Biblioteka” przycisk nazywa się wtedy
 **„Aktualizuj szafki”**. Zamknij KD Max i kliknij.
@@ -200,7 +221,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 - Szafki z biblioteki, które sam przerobiłeś w KD Max, zostają Twoje. Program napisze, które.
 - Szafki już wstawione w projekcie się nie zmieniają. Żeby mieć nową wersję, wstaw je jeszcze raz.
 
-## 10. Powrót do stanu sprzed wgrania
+## 11. Powrót do stanu sprzed wgrania
 
 1. Zamknij KD Max.
 2. W folderze KD Max otwórz folder `kopia_przed_szafkami_<data>`.
@@ -208,7 +229,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 
 Kopia to stan z chwili wgrania. Szafki dodane do biblioteki KD Max później znikną, więc przywracaj od razu, a nie po tygodniach.
 
-## 11. Gdy coś nie działa
+## 12. Gdy coś nie działa
 
 | co widzisz | co zrobić |
 | --- | --- |

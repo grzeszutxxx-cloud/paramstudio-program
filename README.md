@@ -34,8 +34,8 @@ Szufladę program rozpoznaje sam: wysuwa się cała, razem z szynami prowadnic. 
 i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
 [Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
 
-**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 263 szafki i słupki i dopisuje je do
-Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne.
+**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 266 szafek, słupków i paneli i dopisuje je do
+Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne, panele podszafkowe z LED.
 Opis: [Gotowe szafki do KD Max](#gotowe-szafki-do-kd-max). W tym samym oknie są przykłady do obejrzenia i przerobienia:
 lamele, kosze Peka, szafki na okap.
 
@@ -140,6 +140,7 @@ je aktualizuje.
 | Szafki z listwami GTV Vello i profilem GLAX, panele GLAX prosty, L i U | 194 | „36b. Listwy GTV Vello” |
 | Cargo podblatowe, cargo wysokie i Tandem Peka, z uchwytem i z listwą Vello | 6 | „08”, „11” i „36b” |
 | Szafki na okap i narożne z uchwytami | 8 | „08” i „09: Szafki wiszące (Param)” |
+| Zwykłe panele podszafkowe z LED: prosty, L i U | 3 | „09” / „07: Blenda i panel” |
 
 Jak wybierać szuflady, listwy, stronę drzwi i kosze: **[Instrukcja szafek](SZAFKI_KDMAX.md)**, ta sama co przycisk „Instrukcja”
 w oknie „Biblioteka”. Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
