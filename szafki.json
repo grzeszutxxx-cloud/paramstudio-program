@@ -1,12 +1,12 @@
 {
  "format": 1,
- "wersja": "2026-12-27",
- "tytul": "Szafki MERIVOBOX i GTV Vello",
- "opis": "Szafki dolne, zlewowe i słupki z szufladami Blum MERIVOBOX oraz szafki z listwami GTV Vello i profilem GLAX: dolne, narożne, pod piekarnik, słupki, wiszące, na lodówkę i wysokie do poziomu blatu.",
+ "wersja": "2026-12-27.2",
+ "tytul": "Szafki MERIVOBOX, GTV Vello, cargo i Tandem Peka",
+ "opis": "Szafki dolne, zlewowe i słupki z szufladami Blum MERIVOBOX oraz szafki z listwami GTV Vello i profilem GLAX: dolne, narożne, pod piekarnik, słupki, wiszące z panelami prostymi, L i U, na lodówkę i wysokie do poziomu blatu. Do tego cargo podblatowe i wysokie i szafka Tandem z koszami Peka, zwykłe i z listwami, oraz szafki na okap i narożne z uchwytami.",
  "plik": "szafki_KDMax.zip",
- "adres": "https://github.com/grzeszutxxx-cloud/paramstudio-program/releases/download/szafki-2026-12-27/szafki_KDMax.zip",
- "rozmiar": 6884987,
- "sha256": "f24ff7651bc03354a0299ae0245531ab78c3b300bef9ed580f01296111079926",
+ "adres": "https://github.com/grzeszutxxx-cloud/paramstudio-program/releases/download/szafki-2026-12-27.2/szafki_KDMax.zip",
+ "rozmiar": 9222646,
+ "sha256": "cbaf8fc81891378782d6ffe5f6ea26c5f0b57d09e5ede64c29a1956afa194714",
  "zestawy": [
   {
    "nazwa": "Blum MERIVOBOX",
@@ -14,7 +14,15 @@
   },
   {
    "nazwa": "GTV Vello",
-   "szafek": 192
+   "szafek": 194
+  },
+  {
+   "nazwa": "Cargo i Tandem Peka",
+   "szafek": 6
+  },
+  {
+   "nazwa": "Okapowe i narożne FORNIX",
+   "szafek": 8
   }
  ]
 }

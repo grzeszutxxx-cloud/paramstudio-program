@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.8.2**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.9.0**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
@@ -34,7 +34,10 @@ Szufladę program rozpoznaje sam: wysuwa się cała, razem z szynami prowadnic. 
 i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
 [Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
 
-Przycisk **„Biblioteka”** otwiera gotowe szafki do obejrzenia i przerobienia: lamele, kosze Peka, szafki na okap.
+**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 263 szafki i słupki i dopisuje je do
+Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne.
+Opis: [Gotowe szafki do KD Max](#gotowe-szafki-do-kd-max). W tym samym oknie są przykłady do obejrzenia i przerobienia:
+lamele, kosze Peka, szafki na okap.
 
 ![Główne okno ParamStudio: szafka dolna z jedną półką, zaznaczona półka](zrzuty/glowne_okno.png)
 
@@ -47,8 +50,9 @@ stolarnia: [fornix.pl](https://fornix.pl).
 **Pobieraj tylko z tej strony.** Pliku z innego miejsca nie uruchamiaj.
 
 **Co program zmienia w KD Max?** Nic, dopóki sam nie wgrasz szafki przyciskiem „Wgraj do KD Max” albo plikiem
-`wgraj.bat`. Wtedy zmienia dwa pliki, bibliotekę i katalog (`SelfParamUnit.lib` i `YF_Catalog.Lib`), i dokłada
-brakujące modele 3D. Przed wgraniem zapisuje oba pliki w folderze `przed_wgraniem`, obok kopii szafki. Gdy KD Max
+`wgraj.bat`, albo nie klikniesz „Pobierz wszystkie do KD Max” w oknie „Biblioteka”. Wtedy zmienia dwa pliki, bibliotekę i katalog (`SelfParamUnit.lib` i `YF_Catalog.Lib`), i dokłada
+brakujące modele 3D. Przed wgraniem zapisuje oba pliki w folderze `przed_wgraniem`, obok kopii szafki, a przy gotowych
+szafkach w folderze KD Max, w `kopia_przed_szafkami_<data>`. Gdy KD Max
 jest otwarty, niczego nie wgrywa. ⚠ Wersje starsze niż 0.8.1 nie rozpoznawały otwartego KD Max V6.1: pobierz nową,
 a pliku `wgraj.bat` zapisanego starszą wersją używaj tylko przy zamkniętym KD Max.
 
@@ -59,8 +63,9 @@ a pliku `wgraj.bat` zapisanego starszą wersją używaj tylko przy zamkniętym K
 - szafki `.json` tam, gdzie wskażesz,
 - wpis w ustawieniach Claude Desktop, tylko gdy klikniesz „Podłącz do Claude Desktop”.
 
-**Czy łączy się z internetem?** Tylko w jednym celu: przy starcie i po kliknięciu „Sprawdź aktualizację” pyta GitHub
-o numer najnowszej wersji. Wysyła nazwę programu i numer swojej wersji. Nie wysyła Twoich szafek, ustawień ani
+**Czy łączy się z internetem?** Tylko z GitHubem: przy starcie i po kliknięciu „Sprawdź aktualizację” pyta o numer
+najnowszej wersji programu, a gdy masz gotowe szafki, także o ich wersję. W oknie „Biblioteka” czyta, jakie szafki są do
+pobrania, i po kliknięciu pobiera plik z szafkami. Wysyła nazwę programu i numer swojej wersji. Nie wysyła Twoich szafek, ustawień ani
 plików. Strony producentów i inne linki otwiera w Twojej przeglądarce, a pliki pobierasz sam. W folderze Pobrane
 program niczego nie zapisuje: czeka tam na plik, który pobierasz, i szuka paczki Blum do poprawienia starszej szafki.
 Błędów też sam nie wysyła: „Zgłoś błąd” otwiera wypełnione zgłoszenie w przeglądarce, a wysyłasz je Ty.
@@ -119,6 +124,26 @@ Od wersji 0.4.0 program sam sprawdza przy starcie, czy jest nowsza wersja (napis
 Pobrany nowy `ParamStudio.exe` trafia do folderu Pobrane obok starego
 (przeglądarka może nazwać go `ParamStudio (1).exe`). Zamknij ParamStudio i zastąp stary plik nowym. Ustawienia,
 szafki `.json` i kopie zostają, bo leżą poza programem.
+
+## Gotowe szafki do KD Max
+
+1. Zamknij KD Max (cały program).
+2. W ParamStudio kliknij **„Biblioteka”**, a na górze okna **„Pobierz wszystkie do KD Max”**.
+3. Poczekaj na „✓ WGRANE do KD Max” i uruchom KD Max.
+
+Jeden przycisk pobiera wszystko (ok. 9 MB). Twoje szafki zostają bez zmian. Gdy wyjdzie nowsza wersja szafek, ten sam przycisk
+je aktualizuje.
+
+| Co | Ile | Gdzie w katalogu KD Max |
+| --- | --- | --- |
+| Szafki i słupki z szufladami Blum MERIVOBOX | 55 | „08: Szafki stojące (Param)” i „11: Szafki kominowe (Param)” |
+| Szafki z listwami GTV Vello i profilem GLAX, panele GLAX prosty, L i U | 194 | „36b. Listwy GTV Vello” |
+| Cargo podblatowe, cargo wysokie i Tandem Peka, z uchwytem i z listwą Vello | 6 | „08”, „11” i „36b” |
+| Szafki na okap i narożne z uchwytami | 8 | „08” i „09: Szafki wiszące (Param)” |
+
+Jak wybierać szuflady, listwy, stronę drzwi i kosze: **[Instrukcja szafek](SZAFKI_KDMAX.md)**, ta sama co przycisk „Instrukcja”
+w oknie „Biblioteka”. Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
+producentów (Blum, Peka): używaj ich w swoich projektach, nie rozdawaj dalej.
 
 ## Szafka z Blum e-services
 
@@ -325,8 +350,8 @@ drzwiowymi do przodu i zaznacz części sam: „Zostaje w szafce” i „Wyjeżd
 - **„Model jest większy niż szafka”**: sprawdź jednostkę, potem czy model nie stoi bokiem, na końcu wymiary szafki.
 - **Nie ma na liście „obraca się z drzwiami”**: w szafce nie ma drzwi na zawiasach, dodaj je.
 
-Modele są własnością producentów: używaj ich w swoich projektach i nie rozdawaj dalej. ParamStudio ich nie zawiera,
-wczytuje tylko plik, który sam pobierzesz. Wymiary do wiercenia bierz z karty produktu, nie z modelu.
+Modele są własnością producentów: używaj ich w swoich projektach i nie rozdawaj dalej. Tutaj program wczytuje
+tylko plik, który sam pobierzesz. [Gotowe szafki](#gotowe-szafki-do-kd-max) mają modele Blum i Peka już w środku. Wymiary do wiercenia bierz z karty produktu, nie z modelu.
 
 ## Zgłaszanie błędów
 
