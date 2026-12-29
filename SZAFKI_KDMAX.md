@@ -1,6 +1,6 @@
 # Gotowe szafki w KD Max: instrukcja
 
-Biblioteka z 2026-12-27 (wersja 2026-12-27.3): 266 szafek, słupków i paneli w katalogu KD Max.
+Biblioteka z 2026-12-29 (wersja 2026-12-29): 266 szafek, słupków i paneli w katalogu KD Max.
 
 - **Szuflady Blum MERIVOBOX** (55): szafki stojące, zlewowe i słupki, w zwykłym układzie z uchwytami.
 - **Listwy GTV Vello** (194): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
@@ -58,9 +58,8 @@ Używaj tego pola, a nie „zamień stronę”, bo po „zamień stronę” KD M
 
 | szafka | strona okna z polem „Drzwi” |
 | --- | --- |
-| na okap, Tandem z uchwytem | 1 |
-| słupek MERIVOBOX, wisząca z GLAX | 4 |
-| słupek, wysoka, lodówka i Tandem z listwą Vello | 5 |
+| na okap, Tandem z uchwytem | pierwsza |
+| pozostałe | ostatnia |
 
 Listwa pionowa nie zmienia strony razem z drzwiami: ustaw ją osobno na tej samej stronie okna.
 
@@ -70,9 +69,9 @@ Wstaw szafkę i otwórz okno jej parametrów. Szuflady są na innej stronie zale
 
 | szafka | strona okna |
 | --- | --- |
-| szufladowa | 3 |
-| zlewowa | 2 |
-| słupek, wysoka do blatu | 4 |
+| zlewowa | druga |
+| szufladowa, słupek i wysoka z uchwytami | ostatnia |
+| szufladowa, słupek i wysoka z listwami Vello | przedostatnia (na ostatniej są listwy) |
 
 Każda szuflada ma swoją listę:
 
@@ -87,7 +86,7 @@ Długość szuflady dobiera się sama z głębokości szafki.
 **Wkład na sztućce**: lista „Sztućce” (Brak, Stal, Drewnopodobny), w szafkach z górną szufladą 140. Pokazuje się w szufladzie
 M albo K, w szafce od 400 szerokości i 471 głębokości.
 
-**Zlewowa z atrapą**: na stronie 3 lista „W miejscu atrapy”:
+**Zlewowa z atrapą**: na trzeciej stronie lista „W miejscu atrapy”:
 
 - Atrapa,
 - Szuflada M z wycięciem na syfon,
@@ -100,7 +99,7 @@ Gotowy układ, atrapa i pod nią szuflada z wycięciem, to pozycja z dopiskiem �
 Korpus ma **776** wysokości i stoi na cokole **100**. Wtedy pod listwę wchodzi zmywarka 820.
 W jednym ciągu nie mieszaj ich z szafkami 720 ani 770, bo blat wyjdzie na dwóch wysokościach.
 
-Na stronie **4** okna parametrów:
+Na **ostatniej** stronie okna parametrów:
 
 | pole | co wybierasz |
 | --- | --- |
@@ -121,7 +120,7 @@ Po przełączeniu listy w gotowej szafce wysokości frontów popraw ręcznie.
 
 ## 5. Słupki i szafki wysokie z listwą pionową
 
-Na stronie **5** okna wybierasz osobno lewą i prawą stronę:
+Na **ostatniej** stronie okna wybierasz osobno lewą i prawą stronę:
 
 | wybór | kiedy |
 | --- | --- |
@@ -139,10 +138,10 @@ poziome między frontami, jedna na poziomie blatu albo pionowa. Przy skrajnej sz
 
 ## 6. Szafki wiszące z profilem GLAX
 
-1. Wstaw szafki z gałęzi 13. Skrajnym ustaw na stronie 4 bok „Skrajny (dłuższy o 20)”: zakryje koniec profilu.
+1. Wstaw szafki z gałęzi 13. Skrajnym ustaw na ostatniej stronie okna bok „Skrajny (dłuższy o 20)”: zakryje koniec profilu.
 2. Wstaw **„Panel z profilem GLAX”**, jeden na cały ciąg. Długość to suma szerokości szafek bez grubości skrajnych boków.
 3. Spód panelu ustaw **20 niżej** niż spód szafek. Fronty są dłuższe i zakrywają profil.
-4. Kolor profilu (srebrny, czarny, biały, inox) wybierasz w panelu na stronie 4.
+4. Kolor profilu (srebrny, czarny, biały, inox) wybierasz w panelu na ostatniej stronie okna.
 
 **Szafki na dwóch albo trzech ścianach:** wstaw jeden **„Panel L…”** albo **„Panel U…”** zamiast kilku prostych.
 Płyty i profil łączą się w nim w rogu same, profil na ucios 45°.
