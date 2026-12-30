@@ -1,13 +1,17 @@
 # Gotowe szafki w KD Max: instrukcja
 
-Biblioteka z 2026-12-29 (wersja 2026-12-29): 266 szafek, słupków i paneli w katalogu KD Max.
+Biblioteka z 2026-12-30 (wersja 2026-12-30): 274 szafki, słupki i panele w katalogu KD Max.
 
-- **Szuflady Blum MERIVOBOX** (55): szafki stojące, zlewowe i słupki, w zwykłym układzie z uchwytami.
-- **Listwy GTV Vello** (194): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
-  wiszące z profilem GLAX i LED, panele pod wiszące: prosty, L i U. Szuflady w nich to te same MERIVOBOX.
+**Nowe w tej wersji:** szafka z jedną wysoką szufladą i Space Tower (rozdział 3), skrajny bok z panelem (rozdział 4), blenda wysoka (rozdział 5)
+i wyspy: z tyłem albo z dwóch rzędów szafek (rozdział 10).
+
+- **Szuflady Blum MERIVOBOX** (57): szafki stojące, zlewowe, słupki i Space Tower, w zwykłym układzie z uchwytami.
+- **Listwy GTV Vello** (198): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
+  wiszące z profilem GLAX i LED, panele pod wiszące: prosty, L i U, tył wyspy i Space Tower. Szuflady w nich to te same MERIVOBOX.
 - **Cargo i Tandem Peka** (6): cargo podblatowe, cargo wysokie i szafka Tandem, każda z uchwytem i z listwą Vello.
   Zestaw koszy dobiera się sam z szerokości szafki.
-- **Okapowe i narożne FORNIX** (8): szafki wiszące na okap teleskopowy i podszafkowy oraz narożne z blendą, z uchwytami.
+- **Okapowe, narożne i tył wyspy FORNIX** (10): szafki wiszące na okap teleskopowy i podszafkowy, narożne z blendą, zwykły tył wyspy i łącznik
+  do ustawiania szafek plecami do siebie.
 - **Panele podszafkowe z LED** (3): zwykły panel 18 pod szafki wiszące, prosty, L i U, z profilem LED wpuszczonym od spodu albo bez.
 
 Dla KD Max V6 PL ze standardową biblioteką.
@@ -19,7 +23,7 @@ Dla KD Max V6 PL ze standardową biblioteką.
 3. Na górze okna kliknij **„Pobierz wszystkie do KD Max”** i potwierdź.
 4. Poczekaj na napis **„✓ WGRANE do KD Max”** i uruchom KD Max.
 
-Jeden przycisk pobiera wszystko naraz (ok. 9 MB). Program dopisuje szafki do Twojej biblioteki, a to, co już masz, zostaje.
+Jeden przycisk pobiera wszystko naraz (ok. 12 MB). Program dopisuje szafki do Twojej biblioteki, a to, co już masz, zostaje.
 KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia”, pole „Folder KD Max”.
 
 ## 2. Gdzie są szafki w KD Max
@@ -29,11 +33,14 @@ KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia�
 | szafki szufladowe MERIVOBOX | 08: Szafki stojące (Param) / 02: Szuflady, pozycje z dopiskiem MERIVOBOX |
 | szafki zlewowe MERIVOBOX | 08: Szafki stojące (Param) / 04: Zlewowe |
 | słupki MERIVOBOX | 11: Szafki kominowe (Param): zwykłe, na piekarnik, na mikrofalę, na oba |
+| szafka z jedną wysoką szufladą | 08: Szafki stojące (Param) / 02: Szuflady / 01: 1 Szuflada |
+| Space Tower | 11: Szafki kominowe (Param) / 09: Szafa na zapasy |
 | same szuflady | 35. BLUM - MERIVOBOX |
 | cargo podblatowe z uchwytem | 08: Szafki stojące (Param) / 10: Kosz cargo |
 | cargo wysokie i Tandem z uchwytem | 11: Szafki kominowe (Param) / 07: Kosz cargo i 08: Tandem |
 | szafki na okap | 09: Szafki wiszące (Param) / 01: Drzwi oraz 02: Uchylne, pozycje z dopiskiem FORNIX |
 | narożne z uchwytem | 08: Szafki stojące (Param) / 03: Narożne oraz 09: Szafki wiszące (Param) / 04: Narożne, z dopiskiem FORNIX |
+| zwykły tył wyspy i łącznik wyspy | 08: Szafki stojące (Param) / 09: Blenda i panel / 04: Tył wyspy |
 | zwykłe panele podszafkowe z LED | 09: Szafki wiszące (Param) / 07: Blenda i panel / 01: Blenda i panel / Panel podszafkowy |
 | wszystko z listwami Vello | 36b. Listwy GTV Vello |
 
@@ -49,9 +56,11 @@ W gałęzi **36b**:
 | 14 | front lodówki podblatowej |
 | 15 do 18 | wysokie, z dolną częścią do poziomu blatu |
 | 19 | lodówka w wysokiej zabudowie |
-| 20 | blenda do ściany |
+| 20 | blenda do ściany i blenda wysoka |
 | 21 | cargo podblatowe i wysokie |
 | 22 | Tandem |
+| 23 | tył wyspy z listwą |
+| 24 | Space Tower z listwą pionową |
 
 **Drzwi lewe albo prawe.** Szafka, która w katalogu jest tylko lewa, ma w oknie parametrów pole **„Drzwi”** (Lewe / Prawe).
 Używaj tego pola, a nie „zamień stronę”, bo po „zamień stronę” KD Max przy następnej zmianie szafki wraca do lewych.
@@ -79,7 +88,7 @@ Każda szuflada ma swoją listę:
 - **N 68,5 / M 91 / K 129**: niższe boki.
 - **E z relingiem / E BOXCOVER (szkło) / E BOXCAP**: najwyższe.
 
-Długość szuflady dobiera się sama z głębokości szafki.
+Długość szuflady dobiera się sama z głębokości szafki. Dno i tył szuflady mają kolor z wiersza „Szuflada” w stylu KD Max.
 
 **Szuflada wewnętrzna**: lista „Wewn.” (Brak, M, K, E z relingiem, E ze szkłem), tylko w szafkach z wysokim frontem.
 
@@ -94,6 +103,29 @@ M albo K, w szafce od 400 szerokości i 471 głębokości.
 
 Gotowy układ, atrapa i pod nią szuflada z wycięciem, to pozycja z dopiskiem „syfon”.
 
+### Szafka z jedną wysoką szufladą i Space Tower
+
+![Szafka z jednym wysokim frontem, ta sama szafka bez frontu i Space Tower bez drzwi](zrzuty/szafki_szuflady.png)
+
+**Szafka z jedną wysoką szufladą** ma jeden front na całą wysokość. Za nim stoi zwykła szuflada, a nad nią możesz dodać dwie wewnętrzne:
+
+1. W polu **„Wewn.1”** wybierz niższą szufladę, w **„Wewn.2”** wyższą (Brak, M, K, E z relingiem, E ze szkłem). Na start obie są na „Brak”.
+2. **„Wys.W1”** i **„Wys.W2”** to ich wysokość nad wieńcem dolnym. Na start mieści się każda szuflada z listy, więc możesz ich nie ruszać.
+
+**Space Tower** to szafka wysoka z 5 szufladami wewnętrznymi za jednymi drzwiami i półką stałą nad nimi:
+
+| pole | co ustawiasz |
+| --- | --- |
+| Szufl.1 do Szufl.5 | rodzaj każdej szuflady, licząc od dołu. „Brak” usuwa szufladę |
+| Wys.1 do Wys.5 | wysokość szuflady nad wieńcem dolnym |
+| Półka | wysokość półki stałej, od spodu szafki do osi półki |
+| Półki | ile półek nad półką stałą |
+| Drzwi | Lewe albo Prawe |
+
+Najwyższa szuflada mieści się na start tylko jako **M**. Na K albo E obniż ją polem „Wys.5” albo podnieś półkę polem „Półka”.
+Między szufladami zostaw miejsce. Następna może stać wyżej o co najmniej 106, gdy pod nią jest M, 144, gdy K, i 207, gdy E.
+Przy otwieraniu w KD Max wyższe szuflady wysuwają się krócej niż dolne, żeby było je widać. To tylko wygląd.
+
 ## 4. Szafki dolne z listwami Vello
 
 Korpus ma **776** wysokości i stoi na cokole **100**. Wtedy pod listwę wchodzi zmywarka 820.
@@ -103,7 +135,7 @@ Na **ostatniej** stronie okna parametrów:
 
 | pole | co wybierasz |
 | --- | --- |
-| Lewy, Prawy | „Z wycięciem”, gdy obok stoi następna szafka. „Pełny (skrajny)”, gdy bok widać na końcu ciągu |
+| Lewy, Prawy | „Z wycięciem”, gdy obok stoi następna szafka. „Pełny (skrajny)”, gdy bok widać na końcu ciągu. „Z panelem i listwą L”, gdy na końcu ma być panel w kolorze frontów |
 | Kolor | aluminium, stal szczotkowana, biały, czarny mat (na start), jasne złoto |
 | Listwy | „Górna i między frontami” albo „Tylko górna, reszta na dotyk” |
 
@@ -118,6 +150,25 @@ Po przełączeniu listy w gotowej szafce wysokości frontów popraw ręcznie.
 - **Narożna**: w rogu listwy łączy łącznik, jest już w szafce.
 - **Do ściany**: blenda z gałęzi 20, z listwą L na całą szerokość.
 
+### Skrajny bok z panelem
+
+![Trzy rodzaje boku: z wycięciem, pełny oraz z panelem i listwą L](zrzuty/szafki_panel.png)
+
+Przy „Z panelem i listwą L” na boku korpusu stoi ramka z listew dystansowych 24 × 18, a na niej panel 18 w kolorze frontów. Listwa Vello
+skręca na panel pod 45°. Panel wystaje 42 poza szafkę, a fronty są z tej strony same dłuższe o 24.
+
+| pole | co wybierasz |
+| --- | --- |
+| Dół | „Z cokołem” (panel kończy się tak jak fronty) albo „Do podłogi” |
+| Cokół | wysokość cokołu, liczy się tylko przy „Do podłogi” |
+| Tył | „Do ściany” w zwykłym ciągu. Pozostałe są do wysp, patrz rozdział 10 |
+| Ściana | o ile panel jest dłuższy od szafki przy „Do ściany”, na start 65. Wpisz 0, gdy ma być równo z szafką |
+
+- Wybór mają szafki szufladowe, zlewowe z szufladami i szafki z jednymi drzwiami. Szafki z 2 drzwiami go nie mają.
+- W szafce z drzwiami panel może stać tylko po stronie bez zawiasów, bo dłuższe drzwi uderzyłyby w niego przy otwieraniu.
+- ⚠ Fronty szuflad są dłuższe tylko z jednej strony, więc nawierty liczone od krawędzi przesuwają się od strony panelu o 24.
+- Blat i cokół rysuj automatycznie dopiero po ustawieniu panelu. Obejmą go same.
+
 ## 5. Słupki i szafki wysokie z listwą pionową
 
 Na **ostatniej** stronie okna wybierasz osobno lewą i prawą stronę:
@@ -131,6 +182,18 @@ Na **ostatniej** stronie okna wybierasz osobno lewą i prawą stronę:
 
 Między dwoma słupkami listwę wstawia **tylko jeden** z nich: w jednym „Podwójna”, w drugim „Listwa od sąsiada”.
 Listwa ma 32,4 szerokości i wystaje poza szerokość szafki. Następny słupek dosuwa się do listwy sam.
+
+![Rzut z góry: blenda, dwa słupki i listwy pionowe](zrzuty/szafki_slupki.png)
+
+Za listwą „Podwójna” stoją dwie listwy dystansowe z płyty 18 w materiale korpusu, jedna z przodu, druga z tyłu. Łączą oba korpusy.
+
+**Blenda wysoka** (gałąź 20) zakrywa miejsce między szafką wysoką a ścianą. W polu „Szafka” wybierz, z której strony blendy stoi szafka, a potem:
+
+| w blendzie „Listwa” | w szafce z tej strony |
+| --- | --- |
+| Od sąsiada | „Końcowa (dalej panel)” |
+| Podwójna | „Listwa od sąsiada” |
+
 Szuflady w słupkach otwierają się na dotyk.
 
 **Wysokie do blatu** (gałęzie 15 do 18) mają podział frontów na poziomie blatu sąsiednich szafek i pole „Listwy”:
@@ -211,7 +274,69 @@ Szafka węższa niż najmniejszy zestaw zostaje z samym frontem. Głębokość z
 
 Wymiary okapu bierz z jego karty.
 
-## 10. Aktualizacja
+## 10. Wyspa
+
+Wyspę możesz zrobić na trzy sposoby:
+
+| wyspa | czego użyć |
+| --- | --- |
+| jeden rząd szafek Vello, z tyłu panel | „Tył wyspy, listwa Vello”, gałąź 36b / 23 |
+| jeden rząd zwykłych szafek, z tyłu panel | „Panel dekoracyjny, tył wyspy”, gałąź 08 / 09 / 04 |
+| dwa rzędy szafek plecami do siebie | szafki Vello ze wspólnym bokiem albo „Łącznik wyspy” |
+
+### Jeden rząd szafek Vello z tyłem
+
+![Tył wyspy za szafkami i gotowa wyspa z listwą dookoła](zrzuty/szafki_tyl.png)
+
+1. Ustaw rząd szafek. W pierwszej i ostatniej daj od strony końca bok **„Z panelem i listwą L”**, a pole **„Tył”** na **„45° do tyłu wyspy”**.
+2. Wstaw **„Tył wyspy, listwa Vello”**. Szerokość to suma szerokości szafek, bez paneli bocznych.
+3. Przeciągnij go myszą do tylnego rogu skrajnej szafki. Kursor musi być bliżej niż 100 mm od rogu. Tył sam stanie plecami do szafek.
+4. Pola „Lewy” i „Prawy” ustaw na **„45° do panelu”**. Lewy i prawy patrząc na tył wyspy.
+5. „Dół” ustaw tak samo jak w panelach bocznych.
+
+**Wyspa przy ścianie (półwysep):** od strony ściany zostaw w szafce zwykły bok, a w tyle wyspy wybierz „Prosty, do ściany”.
+
+### Jeden rząd zwykłych szafek z tyłem
+
+To jedna płyta 18 w kolorze frontów, bez listwy. Szerokość to suma szafek **razem z panelami bocznymi**, jeśli je masz.
+Przeciągnij ją do tylnego rogu skrajnej szafki, tak samo jak wyżej. W polu „Dół” wybierz „Z cokołem” albo „Do podłogi”.
+
+### Dwa rzędy szafek Vello z jednym bokiem
+
+![Rzut wyspy z dwóch rzędów: jeden panel boczny na oba rzędy](zrzuty/szafki_rzedy.png)
+
+Długi panel należy w całości do szafki z pierwszego rzędu. Szafki w KD Max nie wiedzą o sobie, więc głębokość drugiego rzędu wpisujesz w pierwszym.
+
+1. Ustaw pierwszy rząd. W skrajnych szafkach daj od strony końca bok **„Z panelem i listwą L”**, a „Tył” na **„Wspólny na 2 rzędy”**.
+2. W tych samych szafkach w polu **„Tylny rząd”** wpisz głębokość drugiego rzędu z frontem. Panel od razu narysuje się na całą długość.
+3. Wstaw pierwszą szafkę drugiego rzędu. **Zanim ją przysuniesz**, ustaw bok „Z panelem i listwą L” i „Tył” na **„Bez płyty, wspólny”**.
+   Szafka będzie obrócona, więc gdy koniec wyspy jest z prawej, wybierz w niej **lewy** bok.
+4. Przysuń ją do tylnego rogu ostatniej szafki pierwszego rzędu. Stanie plecami.
+5. Następne szafki dosuwaj do niej z boku. W ostatniej ustaw bok od strony końca wyspy tak samo jak w punkcie 3.
+6. Narysuj automatyczny blat i cokół. Mają objąć oba rzędy naraz.
+
+| przykład | pierwszy rząd | drugi rząd | długość panelu w KD Max |
+| --- | --- | --- | --- |
+| oba rzędy 528 | Tylny rząd: 528 | głębokość 528 | 1056 |
+| drugi rząd płytszy | Tylny rząd: 400 | głębokość 400 | 928 |
+
+⚠ W KD Max rzędy stoją na styk, a plecy HDF wystają 3 mm z tyłu każdej szafki. Przy montażu rzędy będą więc odsunięte o 6, a wspólny panel
+zamów **o 6 dłuższy**, niż pokazuje KD Max: 1062 zamiast 1056. Tak samo o 6 głębszy wychodzi blat.
+
+### Dwa rzędy innych szafek: łącznik wyspy
+
+![Trzy kroki: łącznik do rogu, drugi rząd do łącznika, usunięcie łącznika](zrzuty/szafki_lacznik.png)
+
+KD Max sam nie sklei zwykłych szafek plecami. Pomaga w tym „Łącznik wyspy”, działa też z szafkami ze standardowej biblioteki.
+
+1. Ustaw pierwszy rząd i przysuń łącznik do tylnego rogu ostatniej szafki. W polu „Róg” wybierz prawy albo lewy koniec rzędu, patrząc od frontów.
+2. Pierwszą szafkę drugiego rzędu przysuń do łącznika. Stanie plecami.
+3. Następne szafki dosuwaj do niej z boku.
+4. **Usuń łącznik.** To nie jest część mebla, nie zamawiaj jej.
+
+Przy takiej wyspie KD Max może narysować osobny blat i cokół dla każdego rzędu.
+
+## 11. Aktualizacja
 
 Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W oknie „Biblioteka” przycisk nazywa się wtedy
 **„Aktualizuj szafki”**. Zamknij KD Max i kliknij.
@@ -220,7 +345,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 - Szafki z biblioteki, które sam przerobiłeś w KD Max, zostają Twoje. Program napisze, które.
 - Szafki już wstawione w projekcie się nie zmieniają. Żeby mieć nową wersję, wstaw je jeszcze raz.
 
-## 11. Powrót do stanu sprzed wgrania
+## 12. Powrót do stanu sprzed wgrania
 
 1. Zamknij KD Max.
 2. W folderze KD Max otwórz folder `kopia_przed_szafkami_<data>`.
@@ -228,7 +353,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 
 Kopia to stan z chwili wgrania. Szafki dodane do biblioteki KD Max później znikną, więc przywracaj od razu, a nie po tygodniach.
 
-## 12. Gdy coś nie działa
+## 13. Gdy coś nie działa
 
 | co widzisz | co zrobić |
 | --- | --- |
@@ -236,6 +361,9 @@ Kopia to stan z chwili wgrania. Szafki dodane do biblioteki KD Max później zni
 | „Te szafki już masz” | nic, wszystko jest wgrane |
 | „są już obiekty o tych samych nazwach, ale inne” | masz takie szafki z innego źródła; program ich nie nadpisuje i niczego nie zmienia |
 | „brakuje obiektów, na których stoją te szafki” | biblioteka KD Max różni się od standardowej V6 PL, nic nie zostało zmienione |
+| tył wyspy albo szafka drugiego rzędu się nie przykleja | podejdź kursorem bliżej rogu (do 100 mm). Szafkę drugiego rzędu najpierw ustaw na „Bez płyty, wspólny” |
+| blat albo cokół nie obejmuje panelu | usuń go i narysuj automatyczny jeszcze raz. Szafki wstawione przed aktualizacją wstaw od nowa |
+| wspólny bok wystaje poza drugi rząd albo jest za krótki | popraw pole „Tylny rząd” w szafce z pierwszego rzędu |
 | „nie ma … modeli wyposażenia” | szafki działają, na rysunku brakuje tylko np. wkładu na sztućce |
 
 Przed produkcją sprawdź wymiary w KD Max na swoim projekcie.

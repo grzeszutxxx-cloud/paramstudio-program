@@ -34,8 +34,8 @@ Szufladę program rozpoznaje sam: wysuwa się cała, razem z szynami prowadnic. 
 i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
 [Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
 
-**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 266 szafek, słupków i paneli i dopisuje je do
-Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne, panele podszafkowe z LED.
+**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 274 szafki, słupki i panele i dopisuje je do
+Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne, wyspy, panele podszafkowe z LED.
 Opis: [Gotowe szafki do KD Max](#gotowe-szafki-do-kd-max). W tym samym oknie są przykłady do obejrzenia i przerobienia:
 lamele, kosze Peka, szafki na okap.
 
@@ -131,19 +131,21 @@ szafki `.json` i kopie zostają, bo leżą poza programem.
 2. W ParamStudio kliknij **„Biblioteka”**, a na górze okna **„Pobierz wszystkie do KD Max”**.
 3. Poczekaj na „✓ WGRANE do KD Max” i uruchom KD Max.
 
-Jeden przycisk pobiera wszystko (ok. 9 MB). Twoje szafki zostają bez zmian. Gdy wyjdzie nowsza wersja szafek, ten sam przycisk
+Jeden przycisk pobiera wszystko (ok. 12 MB). Twoje szafki zostają bez zmian. Gdy wyjdzie nowsza wersja szafek, ten sam przycisk
 je aktualizuje.
 
 | Co | Ile | Gdzie w katalogu KD Max |
 | --- | --- | --- |
-| Szafki i słupki z szufladami Blum MERIVOBOX | 55 | „08: Szafki stojące (Param)” i „11: Szafki kominowe (Param)” |
-| Szafki z listwami GTV Vello i profilem GLAX, panele GLAX prosty, L i U | 194 | „36b. Listwy GTV Vello” |
+| Szafki i słupki z szufladami Blum MERIVOBOX, Space Tower | 57 | „08: Szafki stojące (Param)” i „11: Szafki kominowe (Param)” |
+| Szafki z listwami GTV Vello i profilem GLAX, panele GLAX prosty, L i U, tył wyspy | 198 | „36b. Listwy GTV Vello” |
 | Cargo podblatowe, cargo wysokie i Tandem Peka, z uchwytem i z listwą Vello | 6 | „08”, „11” i „36b” |
-| Szafki na okap i narożne z uchwytami | 8 | „08” i „09: Szafki wiszące (Param)” |
+| Szafki na okap i narożne z uchwytami, zwykły tył wyspy i łącznik wyspy | 10 | „08” i „09: Szafki wiszące (Param)” |
 | Zwykłe panele podszafkowe z LED: prosty, L i U | 3 | „09” / „07: Blenda i panel” |
 
-Jak wybierać szuflady, listwy, stronę drzwi i kosze: **[Instrukcja szafek](SZAFKI_KDMAX.md)**, ta sama co przycisk „Instrukcja”
-w oknie „Biblioteka”. Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
+![Tył wyspy z listwą Vello za szafkami i gotowa wyspa](zrzuty/szafki_tyl.png)
+
+Jak wybierać szuflady, listwy, stronę drzwi i kosze, jak zrobić bok z panelem i wyspę: **[Instrukcja szafek z obrazkami](SZAFKI_KDMAX.md)**.
+Przycisk „Instrukcja” w ParamStudio 0.9.0 pokazuje starszą wersję, bez nowych szafek; aktualna jest tutaj. Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
 producentów (Blum, Peka): używaj ich w swoich projektach, nie rozdawaj dalej.
 
 ## Szafka z Blum e-services
