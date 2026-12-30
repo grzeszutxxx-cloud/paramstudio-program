@@ -3,7 +3,7 @@
 **Edytor obiektów parametrycznych (szafek) dla programu KD Max.** Darmowy program dla Windows.
 
 ⬇ **[Pobierz ParamStudio](https://github.com/grzeszutxxx-cloud/paramstudio-program/releases)**
-(Windows, nic nie trzeba instalować). Obecna wersja: **0.9.0**. Pobierz plik `ParamStudio.exe` z najnowszego
+(Windows, nic nie trzeba instalować). Obecna wersja: **0.9.1**. Pobierz plik `ParamStudio.exe` z najnowszego
 wydania i uruchom.
 
 Windows ostrzega przy uruchomieniu? Zobacz: [Czy to bezpieczne?](#czy-to-bezpieczne)
@@ -145,7 +145,7 @@ je aktualizuje.
 ![Tył wyspy z listwą Vello za szafkami i gotowa wyspa](zrzuty/szafki_tyl.png)
 
 Jak wybierać szuflady, listwy, stronę drzwi i kosze, jak zrobić bok z panelem i wyspę: **[Instrukcja szafek z obrazkami](SZAFKI_KDMAX.md)**.
-Przycisk „Instrukcja” w ParamStudio 0.9.0 pokazuje starszą wersję, bez nowych szafek; aktualna jest tutaj. Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
+Ta sama jest w programie pod przyciskiem „Instrukcja” w oknie „Biblioteka” (od wersji 0.9.1). Dla KD Max V6 PL ze standardową biblioteką. Modele 3D szuflad i koszy należą do ich
 producentów (Blum, Peka): używaj ich w swoich projektach, nie rozdawaj dalej.
 
 ## Szafka z Blum e-services
