@@ -1,9 +1,8 @@
 # Gotowe szafki w KD Max: instrukcja
 
-Biblioteka z 2026-12-30 (wersja 2026-12-30): 274 szafki, słupki i panele w katalogu KD Max.
+Biblioteka z 2027-01-01 (wersja 2027-01-01): 278 szafek, słupków i paneli w katalogu KD Max.
 
-**Nowe w tej wersji:** szafka z jedną wysoką szufladą i Space Tower (rozdział 3), skrajny bok z panelem (rozdział 4), blenda wysoka (rozdział 5)
-i wyspy: z tyłem albo z dwóch rzędów szafek (rozdział 10).
+**Nowe w tej wersji:** drzwi wsuwane do kieszeni Blum REVEGO i drzwi do przejścia otwierane do wewnątrz (rozdział 11).
 
 - **Szuflady Blum MERIVOBOX** (57): szafki stojące, zlewowe, słupki i Space Tower, w zwykłym układzie z uchwytami.
 - **Listwy GTV Vello** (198): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
@@ -13,6 +12,8 @@ i wyspy: z tyłem albo z dwóch rzędów szafek (rozdział 10).
 - **Okapowe, narożne i tył wyspy FORNIX** (10): szafki wiszące na okap teleskopowy i podszafkowy, narożne z blendą, zwykły tył wyspy i łącznik
   do ustawiania szafek plecami do siebie.
 - **Panele podszafkowe z LED** (3): zwykły panel 18 pod szafki wiszące, prosty, L i U, z profilem LED wpuszczonym od spodu albo bez.
+- **Drzwi wsuwane Blum REVEGO** (2): zabudowa z drzwiami, które po otwarciu chowają się w kieszeniach. W środek wstawiasz zwykłe szafki.
+- **Drzwi otwierane do wewnątrz** (2): przejście do spiżarni schowane w ciągu szafek wysokich.
 
 Dla KD Max V6 PL ze standardową biblioteką.
 
@@ -23,7 +24,7 @@ Dla KD Max V6 PL ze standardową biblioteką.
 3. Na górze okna kliknij **„Pobierz wszystkie do KD Max”** i potwierdź.
 4. Poczekaj na napis **„✓ WGRANE do KD Max”** i uruchom KD Max.
 
-Jeden przycisk pobiera wszystko naraz (ok. 12 MB). Program dopisuje szafki do Twojej biblioteki, a to, co już masz, zostaje.
+Jeden przycisk pobiera wszystko naraz (ok. 17 MB). Program dopisuje szafki do Twojej biblioteki, a to, co już masz, zostaje.
 KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia”, pole „Folder KD Max”.
 
 ## 2. Gdzie są szafki w KD Max
@@ -42,6 +43,8 @@ KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia�
 | narożne z uchwytem | 08: Szafki stojące (Param) / 03: Narożne oraz 09: Szafki wiszące (Param) / 04: Narożne, z dopiskiem FORNIX |
 | zwykły tył wyspy i łącznik wyspy | 08: Szafki stojące (Param) / 09: Blenda i panel / 04: Tył wyspy |
 | zwykłe panele podszafkowe z LED | 09: Szafki wiszące (Param) / 07: Blenda i panel / 01: Blenda i panel / Panel podszafkowy |
+| drzwi do przejścia otwierane do wewnątrz | 11: Szafki kominowe (Param) / 10: Drzwi do wewnątrz |
+| drzwi wsuwane REVEGO | 11: Szafki kominowe (Param) / 21: Drzwi wsuwane do kieszeni |
 | wszystko z listwami Vello | 36b. Listwy GTV Vello |
 
 W gałęzi **36b**:
@@ -336,7 +339,52 @@ KD Max sam nie sklei zwykłych szafek plecami. Pomaga w tym „Łącznik wyspy�
 
 Przy takiej wyspie KD Max może narysować osobny blat i cokół dla każdego rzędu.
 
-## 11. Aktualizacja
+## 11. Drzwi wsuwane REVEGO i drzwi do wewnątrz
+
+### Drzwi wsuwane do kieszeni Blum REVEGO
+
+![REVEGO duo + duo, uno + duo i drzwi wsunięte w kieszenie](zrzuty/szafki_revego.png)
+
+Szafka REVEGO to same kieszenie, przegroda na górze, fronty i okucia. W środek wstawiasz zwykłe szafki.
+W katalogu są dwie pozycje: „REVEGO uno i duo” z wyborem stron i „REVEGO duo + duo” bez cokołu, z mniejszą liczbą pól.
+
+| pole | co ustawiasz |
+| --- | --- |
+| Szer., Gł., Wys. | szerokość razem z kieszeniami, głębokość razem z frontem, wysokość bez cokołu |
+| Lewa strona, Prawa strona | bez drzwi, uno (1 front, kieszeń 100) albo duo (2 fronty, kieszeń 150) |
+| Cokół | „Bez cokołu, do podłogi” albo „Na cokole”. „Cokół mm” to wysokość cokołu sąsiednich szafek |
+| Przegroda | grubość przegrody nad szafkami, tylko przy duo |
+| Fronty, Front lewy | wszystkie równe albo szerokość lewych wpisana, a prawe dostają resztę |
+| Drzwi | „Zamknięte” albo „Wsunięte w kieszeń” |
+
+- **Otwieranie:** przy „Zamknięte” otwórz drzwi w KD Max na **90**. Staną w kieszeniach razem z okuciami. Po drodze przechodzą przez siebie,
+  bo KD Max nie umie pokazać składania.
+- **Zakres Blum:** cała zabudowa 1155 do 3012 wysokości, od 573 głębokości. Szerokości dla każdego układu są w opisie pola „Szer.”.
+- ⚠ **Przed cięciem** zrób ten sam układ w konfiguratorze Blum i porównaj formatki. Numery okuć też bierz stamtąd, bo zależą od rozmiaru.
+  Samego uno, uno + uno i uno na cokole nie porównaliśmy z plikiem Blum.
+- KD Max nie rysuje wręgów pod ścianki tylne ani wycięć w bokach kieszeni. Są na rysunkach z konfiguratora.
+- Cokół przed kieszeniami dorysuj sam.
+
+### Drzwi do przejścia otwierane do wewnątrz
+
+![Dwie wersje drzwi do wewnątrz, zamknięte i otwarte](zrzuty/szafki_drzwi.png)
+
+| szafka | na czym wiszą drzwi | zawiasy |
+| --- | --- | --- |
+| Regał i przejście | na wąskim regale obok przejścia | Blum CLIP top BLUMOTION 71B3750 |
+| Przejście i szafka na górze | na jednym panelu, nad drzwiami stoi szafka | Blum COMPACT 38B |
+
+| pole | co ustawiasz |
+| --- | --- |
+| Szer. | całość od szafki sąsiada do szafki sąsiada, najwyżej 904 z regałem i 804 z szafką na górze |
+| Regał | szerokość wąskiego regału. Reszta, czyli przejście, najwyżej 702 |
+| Góra, Front górny | wysokość szafki nad drzwiami i jej front: otwierany, podwójny albo podnoszony |
+| Dół drzwi | „Równo z frontami” albo „Do podłogi” (10 nad podłogą) |
+| Drzwi | strona zawiasów, Lewe albo Prawe |
+
+Liczba zawiasów dobiera się sama. Wymiary do wiercenia bierz z karty Blum.
+
+## 12. Aktualizacja
 
 Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W oknie „Biblioteka” przycisk nazywa się wtedy
 **„Aktualizuj szafki”**. Zamknij KD Max i kliknij.
@@ -345,7 +393,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 - Szafki z biblioteki, które sam przerobiłeś w KD Max, zostają Twoje. Program napisze, które.
 - Szafki już wstawione w projekcie się nie zmieniają. Żeby mieć nową wersję, wstaw je jeszcze raz.
 
-## 12. Powrót do stanu sprzed wgrania
+## 13. Powrót do stanu sprzed wgrania
 
 1. Zamknij KD Max.
 2. W folderze KD Max otwórz folder `kopia_przed_szafkami_<data>`.
@@ -353,7 +401,7 @@ Gdy wyjdzie nowsza biblioteka, na dole okna ParamStudio pojawi się przycisk. W 
 
 Kopia to stan z chwili wgrania. Szafki dodane do biblioteki KD Max później znikną, więc przywracaj od razu, a nie po tygodniach.
 
-## 13. Gdy coś nie działa
+## 14. Gdy coś nie działa
 
 | co widzisz | co zrobić |
 | --- | --- |
