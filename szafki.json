@@ -1,12 +1,12 @@
 {
  "format": 1,
- "wersja": "2027-01-01",
+ "wersja": "2027-01-02",
  "tytul": "Szafki MERIVOBOX, GTV Vello, Peka i drzwi REVEGO",
- "opis": "Szafki dolne, zlewowe i słupki z szufladami Blum MERIVOBOX oraz szafki z listwami GTV Vello i profilem GLAX: dolne, narożne, pod piekarnik, słupki, wiszące z panelami prostymi, L i U, na lodówkę i wysokie do poziomu blatu. Do tego cargo podblatowe i wysokie i szafka Tandem z koszami Peka, zwykłe i z listwami, szafki na okap i narożne z uchwytami oraz zwykłe panele podszafkowe z LED. Szafka z jedną wysoką szufladą i wewnętrznymi, Space Tower, skrajny bok z panelem, blenda wysoka, tył wyspy i wyspa z dwóch rzędów szafek. Nowe: drzwi wsuwane do kieszeni Blum REVEGO (uno, duo i oba razem) oraz drzwi do przejścia otwierane do wewnątrz.",
+ "opis": "Szafki dolne, zlewowe i słupki z szufladami Blum MERIVOBOX oraz szafki z listwami GTV Vello i profilem GLAX: dolne, narożne, pod piekarnik, słupki, wiszące z panelami prostymi, L i U, na lodówkę i wysokie do poziomu blatu. Do tego cargo podblatowe i wysokie i szafka Tandem z koszami Peka, zwykłe i z listwami, szafki na okap i narożne z uchwytami oraz zwykłe panele podszafkowe z LED. Szafka z jedną wysoką szufladą i wewnętrznymi, Space Tower, skrajny bok z panelem, blenda wysoka, tył wyspy i wyspa z dwóch rzędów szafek, drzwi wsuwane do kieszeni Blum REVEGO (uno, duo i oba razem) oraz drzwi do przejścia otwierane do wewnątrz. Nowy: blat barowy wyspy z płytą tylną i nogami w jednym elemencie.",
  "plik": "szafki_KDMax.zip",
- "adres": "https://github.com/grzeszutxxx-cloud/paramstudio-program/releases/download/szafki-2027-01-01/szafki_KDMax.zip",
- "rozmiar": 16561933,
- "sha256": "0272c38fb017cf546ec3d1f8ad0045405d365512bf35e4251a3294933847be33",
+ "adres": "https://github.com/grzeszutxxx-cloud/paramstudio-program/releases/download/szafki-2027-01-02/szafki_KDMax.zip",
+ "rozmiar": 16576373,
+ "sha256": "c851cb4a39d53c97a6eea5a400d6c735e05c4e8f92c8fde0dc600ab8bf34918d",
  "zestawy": [
   {
    "nazwa": "Blum MERIVOBOX",
@@ -21,8 +21,8 @@
    "szafek": 6
   },
   {
-   "nazwa": "Okapowe, narożne i tył wyspy FORNIX",
-   "szafek": 10
+   "nazwa": "Okapowe, narożne, tył wyspy i blat barowy FORNIX",
+   "szafek": 11
   },
   {
    "nazwa": "Panele podszafkowe z LED",

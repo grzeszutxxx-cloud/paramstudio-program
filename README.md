@@ -34,7 +34,7 @@ Szufladę program rozpoznaje sam: wysuwa się cała, razem z szynami prowadnic. 
 i prowadnicami, które zostają w szafce. Kosze Tandem z Peki program ustawia sam. Opis krok po kroku:
 [Akcesoria Peka, GTV i innych producentów](#akcesoria-peka-gtv-i-innych-producentów).
 
-**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 278 szafek, słupków i paneli i dopisuje je do
+**Gotowe szafki do KD Max.** Przycisk **„Biblioteka”** pobiera jednym kliknięciem 279 szafek, słupków i paneli i dopisuje je do
 Twojego KD Max: szuflady Blum MERIVOBOX, listwy GTV Vello z profilem GLAX, cargo i Tandem Peka, szafki na okap i narożne, wyspy, panele podszafkowe z LED, drzwi wsuwane Blum REVEGO.
 Opis: [Gotowe szafki do KD Max](#gotowe-szafki-do-kd-max). W tym samym oknie są przykłady do obejrzenia i przerobienia:
 lamele, kosze Peka, szafki na okap.

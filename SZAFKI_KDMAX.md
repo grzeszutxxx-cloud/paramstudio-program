@@ -1,16 +1,16 @@
 # Gotowe szafki w KD Max: instrukcja
 
-Biblioteka z 2027-01-01 (wersja 2027-01-01): 278 szafek, słupków i paneli w katalogu KD Max.
+Biblioteka z 2027-01-02 (wersja 2027-01-02): 279 szafek, słupków i paneli w katalogu KD Max.
 
-**Nowe w tej wersji:** drzwi wsuwane do kieszeni Blum REVEGO i drzwi do przejścia otwierane do wewnątrz (rozdział 11).
+**Nowe w tej wersji:** blat barowy wyspy z płytą tylną i nogami w jednym elemencie (rozdział 10).
 
 - **Szuflady Blum MERIVOBOX** (57): szafki stojące, zlewowe, słupki i Space Tower, w zwykłym układzie z uchwytami.
 - **Listwy GTV Vello** (198): szafki bez uchwytów, z listwą wpuszczoną w wycięcia w bokach. Dolne, narożne, słupki, wysokie do blatu,
   wiszące z profilem GLAX i LED, panele pod wiszące: prosty, L i U, tył wyspy i Space Tower. Szuflady w nich to te same MERIVOBOX.
 - **Cargo i Tandem Peka** (6): cargo podblatowe, cargo wysokie i szafka Tandem, każda z uchwytem i z listwą Vello.
   Zestaw koszy dobiera się sam z szerokości szafki.
-- **Okapowe, narożne i tył wyspy FORNIX** (10): szafki wiszące na okap teleskopowy i podszafkowy, narożne z blendą, zwykły tył wyspy i łącznik
-  do ustawiania szafek plecami do siebie.
+- **Okapowe, narożne, tył wyspy i blat barowy FORNIX** (11): szafki wiszące na okap teleskopowy i podszafkowy, narożne z blendą, zwykły tył wyspy,
+  blat barowy z nogami i łącznik do ustawiania szafek plecami do siebie.
 - **Panele podszafkowe z LED** (3): zwykły panel 18 pod szafki wiszące, prosty, L i U, z profilem LED wpuszczonym od spodu albo bez.
 - **Drzwi wsuwane Blum REVEGO** (2): zabudowa z drzwiami, które po otwarciu chowają się w kieszeniach. W środek wstawiasz zwykłe szafki.
 - **Drzwi otwierane do wewnątrz** (2): przejście do spiżarni schowane w ciągu szafek wysokich.
@@ -41,7 +41,7 @@ KD Max w innym folderze niż `C:\KDMax`: ustaw go w ParamStudio w „Ustawienia�
 | cargo wysokie i Tandem z uchwytem | 11: Szafki kominowe (Param) / 07: Kosz cargo i 08: Tandem |
 | szafki na okap | 09: Szafki wiszące (Param) / 01: Drzwi oraz 02: Uchylne, pozycje z dopiskiem FORNIX |
 | narożne z uchwytem | 08: Szafki stojące (Param) / 03: Narożne oraz 09: Szafki wiszące (Param) / 04: Narożne, z dopiskiem FORNIX |
-| zwykły tył wyspy i łącznik wyspy | 08: Szafki stojące (Param) / 09: Blenda i panel / 04: Tył wyspy |
+| zwykły tył wyspy, blat barowy i łącznik wyspy | 08: Szafki stojące (Param) / 09: Blenda i panel / 04: Tył wyspy |
 | zwykłe panele podszafkowe z LED | 09: Szafki wiszące (Param) / 07: Blenda i panel / 01: Blenda i panel / Panel podszafkowy |
 | drzwi do przejścia otwierane do wewnątrz | 11: Szafki kominowe (Param) / 10: Drzwi do wewnątrz |
 | drzwi wsuwane REVEGO | 11: Szafki kominowe (Param) / 21: Drzwi wsuwane do kieszeni |
@@ -279,12 +279,13 @@ Wymiary okapu bierz z jego karty.
 
 ## 10. Wyspa
 
-Wyspę możesz zrobić na trzy sposoby:
+Wyspę możesz zrobić na cztery sposoby:
 
 | wyspa | czego użyć |
 | --- | --- |
 | jeden rząd szafek Vello, z tyłu panel | „Tył wyspy, listwa Vello”, gałąź 36b / 23 |
 | jeden rząd zwykłych szafek, z tyłu panel | „Panel dekoracyjny, tył wyspy”, gałąź 08 / 09 / 04 |
+| jeden rząd szafek, z tyłu blat barowy na nogach | „Szafka stojąca, blat barowy…”, gałąź 08 / 09 / 04 |
 | dwa rzędy szafek plecami do siebie | szafki Vello ze wspólnym bokiem albo „Łącznik wyspy” |
 
 ### Jeden rząd szafek Vello z tyłem
@@ -303,6 +304,30 @@ Wyspę możesz zrobić na trzy sposoby:
 
 To jedna płyta 18 w kolorze frontów, bez listwy. Szerokość to suma szafek **razem z panelami bocznymi**, jeśli je masz.
 Przeciągnij ją do tylnego rogu skrajnej szafki, tak samo jak wyżej. W polu „Dół” wybierz „Z cokołem” albo „Do podłogi”.
+
+### Jeden rząd szafek z blatem barowym
+
+![Blat barowy za szafkami i gotowa wyspa od strony stołków](zrzuty/szafki_bar.png)
+
+Płyta tylna, blat barowy i nogi to jeden element, wstawiasz go za jednym razem. Drugiego tyłu wyspy już nie dawaj.
+
+1. Ustaw rząd szafek.
+2. Wstaw **„Szafka stojąca, blat barowy z nogą i tyłem wyspy”**. Szerokość to suma szafek **razem z panelami bocznymi**, jeśli je masz. Nogi stoją na zewnątrz tego wymiaru.
+3. Przeciągnij go do tylnego rogu skrajnej szafki. Sam stanie plecami do szafek.
+
+| pole | na start | co ustawia |
+| --- | --- | --- |
+| Wysokość | 1100 | od podłogi do wierzchu baru |
+| Szer. baru | 400 | szerokość blatu barowego |
+| Nałożenie | 82 | o ile blat barowy wchodzi nad blat z szafkami |
+| Lewy, Prawy | Noga | „Noga” albo „Do ściany”, patrząc od strony stołków |
+| Noga | Podwójna 2 × 18 | do wyboru też „Pojedyncza 18” i „Z blatu 38” |
+| Do ściany | 65 | o ile dłużej od szafek na końcu przy ścianie |
+| Cokół | 100 | wpisz wysokość cokołu swoich szafek |
+
+- **Wyspa wolnostojąca:** noga z obu stron. **Półwysep:** od strony ściany wybierz „Do ściany”.
+- **Kolory** idą ze stylu: płyta tylna jak fronty, nogi z płyt 18 jak panel końcowy, blat barowy i noga z blatu 38 jak blat. Każdą część można
+  pomalować osobno.
 
 ### Dwa rzędy szafek Vello z jednym bokiem
 
@@ -409,7 +434,7 @@ Kopia to stan z chwili wgrania. Szafki dodane do biblioteki KD Max później zni
 | „Te szafki już masz” | nic, wszystko jest wgrane |
 | „są już obiekty o tych samych nazwach, ale inne” | masz takie szafki z innego źródła; program ich nie nadpisuje i niczego nie zmienia |
 | „brakuje obiektów, na których stoją te szafki” | biblioteka KD Max różni się od standardowej V6 PL, nic nie zostało zmienione |
-| tył wyspy albo szafka drugiego rzędu się nie przykleja | podejdź kursorem bliżej rogu (do 100 mm). Szafkę drugiego rzędu najpierw ustaw na „Bez płyty, wspólny” |
+| tył wyspy, blat barowy albo szafka drugiego rzędu się nie przykleja | podejdź kursorem bliżej rogu (do 100 mm). Szafkę drugiego rzędu najpierw ustaw na „Bez płyty, wspólny” |
 | blat albo cokół nie obejmuje panelu | usuń go i narysuj automatyczny jeszcze raz. Szafki wstawione przed aktualizacją wstaw od nowa |
 | wspólny bok wystaje poza drugi rząd albo jest za krótki | popraw pole „Tylny rząd” w szafce z pierwszego rzędu |
 | „nie ma … modeli wyposażenia” | szafki działają, na rysunku brakuje tylko np. wkładu na sztućce |
